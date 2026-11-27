@@ -215702,8 +215702,11 @@ G26TI000298	232316
 G26BCF0007B	232317	local-akmola	08-local-decisions/152-akmolinskoi-oblasti/15200400-akkolskogo-raiona/2026/1104-ob-opredelenii-perechnia-prioritetnykh-napravlenii-raskhodov-biu-G26BCF0007B
 V2600040380	232318		
 V2600040381	232319		
+V2600040384	232320		
 V2600040385	232321		
 V2600040387	232322		
+V2600040388	232323		
+V2600040389	232324		
 V2600040390	232325	ministerial	07-ministerial/103010000000-dsm/2026/1109-ob-utverzhdenii-metodiki-rascheta-raskhodov-na-obuchenie-na-nauc-V2600040390
 G26RR000155	232326	ministerial	07-ministerial/103010000000-dsm/2026/1102-ob-opredelenii-perechnia-referens-laboratorii-osushchestvliaiush-G26RR000155
 P2600001001	232327		
@@ -215731,19 +215734,41 @@ G26N000322A	232348
 G26SI00213A	232349	government	06-government/165-severo-kazakhstanskoi-oblasti/2026/1105-ob-utverzhdenii-pravil-obespecheniia-vozvratnosti-deneg-sobstven-G26SI00213A
 G24R000092M	232350	local-almaty-city	08-local-decisions/155-g-almaty/15500000-g-almaty/2024/0329-ob-utverzhdenii-polozheniia-o-gosudarstvennom-uchrezhdenii-reviz-G24R000092M
 G25R000225M	232351	local-almaty-city	08-local-decisions/155-g-almaty/15500000-g-almaty/2025/0709-o-voprosakh-prisvoeniia-naimenovanii-ulitsam-goroda-almaty-G25R000225M
+V2600040237	232352		
+V2600040391	232353	ministerial	07-ministerial/103016000000-enbek/2026/1110-ob-utverzhdenii-pravil-priznaniia-mezhdunarodnykh-sertifikatov-p-V2600040391
+V26PH040379	232354		
+V26PC040382	232355		
 V2600040392	232356		
+V2600040393	232357	ministerial	07-ministerial/103047000000-ecogeo/2026/1110-ob-utverzhdenii-pravil-vedeniia-ucheta-distantsionnogo-kontrolia-V2600040393
+V2600040394	232358		
 G26NT000231	232359		
 G26RR000162	232360		
 G26BCH0010B	232361	local-akmola	08-local-decisions/152-akmolinskoi-oblasti/15200400-akkolskogo-raiona/2026/1104-ob-opredelenii-perechnia-prioritetnykh-napravlenii-raskhodov-biu-G26BCH0010B
 G26BJ10170A	232362	government	06-government/152-akmolinskoi-oblasti/2026/1107-ob-ustanovlenii-publichnogo-servituta-G26BJ10170A
 V2600040386	232363		
+V2600040395	232364	ministerial	07-ministerial/103010000000-dsm/2026/1110-ob-utverzhdenii-pravil-provedeniia-vnutrennego-infektsionnogo-au-V2600040395
 V2600040396	232365	government	06-government/135-agentstvo-respubliki-kazakhstan-po-regulirovanii/2026/1110-ob-utverzhdenii-trebovanii-k-sisteme-vnutrennego-kontrolia-kazak-V2600040396
+V2600040397	232366	ministerial	07-ministerial/103051000000-transport/2026/1110-ob-utverzhdenii-pravil-organizatsii-raboty-bespilotnykh-transpor-V2600040397
+V2600040398	232367		
 G26E0000748	232368		
+G26JC000471	232369		
+G26GH00003B	232370		
+V2600040399	232371	ministerial	07-ministerial/103002000000-minfin/2026/1110-ob-utverzhdenii-pravil-uvedomleniia-organa-gosudarstvennykh-dokh-V2600040399
 V2600040400	232372	ministerial	07-ministerial/131000000000-atom-energiyasy/2026/1111-ob-utverzhdenii-pravil-formirovaniia-i-vedeniia-reestra-postavsh-V2600040400
+V2600040402	232373		
+V2600040403	232374	ministerial	07-ministerial/103047000000-ecogeo/2026/1111-ob-utverzhdenii-proverochnykh-listov-kotorye-razmeshchaiutsia-v-V2600040403
 V2600040404	232375		
+V2600040405	232376		
 V2600040407	232377		
+V2600040406	232378		
+V2600040409	232379	ministerial	07-ministerial/103054000000-maidd/2026/1110-ob-utverzhdenii-pravil-osushchestvleniia-otraslevoi-ekspertizy-v-V2600040409
+V2600040408	232380		
 P2600001003	232381		
 G26NZA00130	232382	ministerial	07-ministerial/136001000000-biuro-natsionalnoi-statistiki/2026/1109-ob-utverzhdenii-pravil-provedeniia-analiza-statisticheskoi-deiat-G26NZA00130
+G26E0000770	232383		
+G26IK000326	232384		
+G26F0000396	232385	ministerial	07-ministerial/103012000000-moa/2026/1106-ob-utverzhdenii-perechnia-vrednykh-organizmov-borba-s-kotorymi-o-G26F0000396
+G26UP00747A	232386		
 V26UI040383	232387		
 G26UP00748A	232388	government	06-government/166-turkestanskoi-oblasti/2026/1111-ob-utverzhdenii-koeffitsienta-zonirovaniia-v-zhetysaiskom-raione-G26UP00748A
 G26SF00291A	232389	government	06-government/165-severo-kazakhstanskoi-oblasti/2026/1112-ob-utverzhdenii-koeffitsientov-zonirovaniia-k-zon-uchityvaiushch-G26SF00291A
@@ -215753,6 +215778,148 @@ G26NE00194A	232392	government	06-government/162-kostanaiskoi-oblasti/2026/1112-o
 V2600040413	232393	ministerial	07-ministerial/103012000000-moa/2026/1112-o-vvedenii-zapreta-na-vvoz-iaits-kur-svezhikh-na-territoriiu-res-V2600040413
 G26M000206A	232394		
 G26SF00239A	232395	government	06-government/165-severo-kazakhstanskoi-oblasti/2026/0922-ob-otmene-postanovleniia-akimata-esilskogo-raiona-severo-kazakhs-G26SF00239A
+Z2600000011	232396		
+V2600040410	232397		
+V2600040411	232398		
+V2600040412	232399		
 Z2600000012	232400		
 V26NN040414	232401	government	06-government/162-kostanaiskoi-oblasti/2026/1030-ob-utverzhdenii-pravil-obespecheniia-vozvratnosti-deneg-sobstven-V26NN040414
 G26SD00167A	232402		
+G26NP000289	232403	ministerial	07-ministerial/103047000000-ecogeo/2026/1104-ob-utverzhdenii-perechnia-vidov-deiatelnosti-tekhnologicheski-sv-G26NP000289
+G26IS000571	232404		
+V2600040415	232405		
+V2600040416	232406		
+G26FD00214A	232407	government	06-government/168-oblasti-abai/2026/1109-ob-ustanovlenii-publichnogo-servituta-na-zemelnyi-uchastok-tovar-G26FD00214A
+G26NC00556A	232408	government	06-government/162-kostanaiskoi-oblasti/2026/1112-ob-utverzhdenii-koeffitsientov-zonirovaniia-uchityvaiushchikh-me-G26NC00556A
+G26BC00013B	232409	local-akmola	08-local-decisions/152-akmolinskoi-oblasti/15200401-bogenbaiskogo-selskogo-okruga/2026/1104-ob-opredelenii-perechnia-prioritetnykh-napravlenii-raskhodov-biu-G26BC00013B
+G26IK000308	232410	ministerial	07-ministerial/103051000000-transport/2026/1103-ob-utverzhdenii-perechnia-gruzov-podlezhashchikh-soprovozhdeniiu-G26IK000308
+U2600001561	232411		
+G26IK000299	232412		
+G26E0000772	232413	ministerial	07-ministerial/103002000000-minfin/2026/1112-o-priostanovlenii-deistvii-nekotorykh-strukturnykh-elementov-pri-G26E0000772
+P2600001006	232414		
+P2600001009	232415		
+V2600040417	232416		
+G26NK00139A	232417	government	06-government/162-kostanaiskoi-oblasti/2026/1112-ob-utverzhdenii-koeffitsientov-zonirovaniia-uchityvaiushchikh-me-G26NK00139A
+P2600000961	232418		
+G26SH00327A	232419		
+G26C000235A	232420	government	06-government/153-aktiubinskoi-oblasti/2026/1116-ob-utverzhdenii-perechnia-prioritetnykh-kultur-i-norm-subsidii-n-G26C000235A
+G26H009701A	232421		
+V2600040419	232422	ministerial	07-ministerial/131000000000-atom-energiyasy/2026/1113-ob-utverzhdenii-pravil-perevoda-iadernykh-materialov-i-ili-radio-V2600040419
+V2600040418	232423	ministerial	07-ministerial/131000000000-atom-energiyasy/2026/1113-ob-utverzhdenii-perechnia-trebovanii-narushenie-kotorykh-vlechet-V2600040418
+V26SE040426	232424		
+G26JVM00421	232425		
+G26BQ11370A	232426		
+G26UA05025A	232427		
+V2600040420	232428		
+V2600040421	232429	ministerial	07-ministerial/103012000000-moa/2026/1116-ob-utverzhdenii-pravil-markirovki-i-proslezhivaemosti-otdelnykh-V2600040421
+V2600040423	232430		
+G26E0000774	232431		
+G26HN000516	232432		
+G26HN000515	232433		
+G26IS000569	232434	ministerial	07-ministerial/103052000000-mps/2026/1110-ob-utverzhdenii-pravil-akkreditatsii-zhurnalistov-predstavitelei-G26IS000569
+G26G0000438	232435		
+V2600040422	232436		
+V2600040424	232437		
+V2600040425	232438		
+V2600040427	232439		
+V2600040429	232440		
+G26SA02328A	232441	government	06-government/165-severo-kazakhstanskoi-oblasti/2026/1117-ob-utverzhdenii-pravil-predostavleniia-kommunalnykh-uslug-v-goro-G26SA02328A
+G26SA02329A	232442	government	06-government/165-severo-kazakhstanskoi-oblasti/2026/1117-ob-utverzhdenii-pravil-obespecheniia-vozvratnosti-deneg-sobstven-G26SA02329A
+V26GDI00106	232443	local-zhambyl	08-local-decisions/158-zhambylskoi-oblasti/15800500-zhualynskogo-raiona/2026/0820-o-prisvoenii-naimenovanii-sostavnym-chastiam-sela-bauyrzhana-mom-V26GDI00106
+V2600040428	232444	ministerial	07-ministerial/joint/103010000000-120000000000/2026/1113-ob-utverzhdenii-pravil-provedeniia-protsedur-po-vyiavleniiu-priz-V2600040428
+G26UI00339A	232445		
+G26LF00132B	232446	local-kyzylorda	08-local-decisions/161-kyzylordinskoi-oblasti/16100601-selskogo-okruga-myrzabai-akhun/2026/1116-ob-ustanovlenii-ogranichitelnykh-meropriiatii-G26LF00132B
+G26L000234A	232447	government	06-government/161-kyzylordinskoi-oblasti/2026/1111-ob-opredelenii-ostrodefitsitnykh-meditsinskikh-spetsialnostei-v-G26L000234A
+G26BP03194A	232448		
+G26KM00307A	232449	government	06-government/160-karagandinskoi-oblasti/2026/1116-ob-ustanovlenii-publichnogo-servituta-G26KM00307A
+G26PL23711A	232450	government	06-government/164-pavlodarskoi-oblasti/2026/1116-ob-utverzhdenii-polozhenii-o-kommunalnykh-gosudarstvennykh-uchre-G26PL23711A
+G26PG01782A	232451	government	06-government/164-pavlodarskoi-oblasti/2026/1112-ob-utverzhdenii-polozheniia-kommunalnogo-gosudarstvennogo-uchrez-G26PG01782A
+G26PA25141A	232452		
+G26G0000454	232454		
+G26RR000171	232455		
+G26TI000305	232456	ministerial	07-ministerial/103046000000-mti/2026/1116-ob-utverzhdenii-pravil-raspredeleniia-tarifnykh-kvot-mezhdu-ucha-G26TI000305
+G26NM00215A	232457	government	06-government/162-kostanaiskoi-oblasti/2026/1117-ob-ustanovlenii-publichnogo-servituta-tovarishchestvu-s-ogranich-G26NM00215A
+G26NM00214A	232458		
+G26NM00216A	232459	government	06-government/162-kostanaiskoi-oblasti/2026/1117-ob-ustanovlenii-publichnogo-servituta-tovarishchestvu-s-ogranich-G26NM00216A
+G26NM00213A	232460		
+V2600040430	232461		
+V2600040431	232462		
+V2600040432	232463		
+V2600040433	232464		
+G26HN000404	232465		
+G26UL00256A	232466	government	06-government/166-turkestanskoi-oblasti/2026/1103-ob-utverzhdenii-tarifov-na-spetsialnye-sotsialnye-uslugi-na-2027-G26UL00256A
+G26SC00388A	232467	government	06-government/165-severo-kazakhstanskoi-oblasti/2026/1103-ob-utverzhdenii-perechnia-kategorii-grazhdan-polzuiushchikhsia-f-G26SC00388A
+V2600040434	232468	ministerial	07-ministerial/103052000000-mps/2026/1117-o-nekotorykh-voprosakh-regulirovaniia-vyvoza-stalnykh-zagotovok-V2600040434
+G26E0000472	232470		
+G26BCM0007B	232471	local-akmola	08-local-decisions/152-akmolinskoi-oblasti/15200401-bogenbaiskogo-selskogo-okruga/2026/1104-ob-opredelenii-perechnia-prioritetnykh-napravlenii-raskhodov-biu-G26BCM0007B
+G26BCB0010B	232472	local-akmola	08-local-decisions/152-akmolinskoi-oblasti/15200400-akkolskogo-raiona/2026/1104-ob-opredelenii-perechnia-prioritetnykh-napravlenii-raskhodov-biu-G26BCB0010B
+G26BP04244A	232473	government	06-government/152-akmolinskoi-oblasti/2026/1117-ob-opredelenii-perechnia-prioritetnykh-napravlenii-raskhodov-biu-G26BP04244A
+V2600040307	232474	government	06-government/135-agentstvo-respubliki-kazakhstan-po-regulirovanii/2026/1030-ob-utverzhdenii-pravil-provedeniia-finansovymi-organizatsiiami-m-V2600040307
+V2600040437	232476		
+G26IY111461	232477		
+G26BF11212A	232479	government	06-government/152-akmolinskoi-oblasti/2026/1117-ob-utverzhdenii-koeffitsientov-zonirovaniia-uchityvaiushchikh-me-G26BF11212A
+G26PF28411A	232480		
+S2600000091	232481	codes	04-parliament-acts/2026/1113-o-peresmotre-nekotorykh-normativnykh-postanovlenii-konstitutsion-S2600000091
+V2600040439	232483		
+G26GJ01263A	232485	government	06-government/158-zhambylskoi-oblasti/2026/1102-ob-utverzhdenii-pravil-predostavleniia-kommunalnykh-uslug-po-tal-G26GJ01263A
+S2600000090	232486	codes	04-parliament-acts/2026/1113-ob-utverzhdenii-reglamenta-konstitutsionnogo-suda-respubliki-kaz-S2600000090
+P2600001021	232487	government	06-government/103-pravitelstvo/2026/1116-o-sozdanii-respublikanskogo-gosudarstvennogo-uchrezhdeniia-natsi-P2600001021
+G26O0000400	232489	ministerial	07-ministerial/103007000000-emer/2026/1106-ob-utverzhdenii-perechnia-zakrytykh-i-obosoblennykh-voennykh-gor-G26O0000400
+V2600040440	232490		
+V2600040441	232491		
+G26SA02339A	232492		
+G26SA02338A	232493		
+G26CM00287A	232494	government	06-government/153-aktiubinskoi-oblasti/2026/1116-ob-ustanovlenii-publichnogo-servituta-G26CM00287A
+G26SEQ0024B	232495	local-north-kazakhstan	08-local-decisions/165-severo-kazakhstanskoi-oblasti/16501401-nezhinskogo-selskogo-okruga/2026/1119-ob-ustanovlenii-publichnogo-servituta-G26SEQ0024B
+G26ND00365A	232496	government	06-government/162-kostanaiskoi-oblasti/2026/1117-ob-utverzhdenii-koeffitsientov-zonirovaniia-uchityvaiushchikh-me-G26ND00365A
+G26KK08301A	232497		
+Z2600000013	232498	codes	20-international/2026/1118-o-ratifikatsii-soglasheniia-o-zaime-obychnye-operatsii-programma-Z2600000013
+G26NZA00034	232499	ministerial	07-ministerial/136001000000-biuro-natsionalnoi-statistiki/2026/1118-ob-utverzhdenii-tsen-na-tovary-raboty-uslugi-proizvodimye-i-ili-G26NZA00034
+V2600040442	232500		
+V2600040443	232501		
+V2600040444	232502		
+V2600040446	232503		
+V2600040447	232505		
+P2600001027	232506		
+P2600001028	232507		
+G26NL00220A	232509	government	06-government/162-kostanaiskoi-oblasti/2026/1120-ob-utverzhdenii-koeffitsientov-zonirovaniia-uchityvaiushchikh-me-G26NL00220A
+G26UQ00276A	232511	government	06-government/166-turkestanskoi-oblasti/2026/1112-ob-utverzhdenii-tarifov-na-predostavlenie-spetsialnykh-sotsialny-G26UQ00276A
+G26U0000200	232512	government	06-government/joint/166000000001-166000000002/2026/1112-ob-uprazdnenii-nekotorykh-naselennykh-punktov-raiona-sauran-turk-G26U0000200
+G26UE00066A	232513	government	06-government/166-turkestanskoi-oblasti/2026/1118-ob-utverzhdenii-tarifov-na-okazanie-spetsialnykh-sotsialnykh-usl-G26UE00066A
+U2600001555	232519		
+V2600040452	232520		
+G26NTH0013B	232522		
+G26ZA00034B	232525		
+G26KM00310A	232526	government	06-government/160-karagandinskoi-oblasti/2026/1119-ob-ustanovlenii-publichnogo-servituta-G26KM00310A
+G26ZM00182A	232529	government	06-government/159-zapadno-kazakhstanskoi-oblasti/2026/1119-ob-utverzhdenii-koeffitsientov-zonirovaniia-uchityvaiushchikh-me-G26ZM00182A
+V2600040455	232534		
+V2600040457	232538		
+V2600040458	232539		
+G26C0000871	232542	ministerial	07-ministerial/joint/103003000000-103054000000/2026/1118-o-realizatsii-pilotnogo-proekta-po-vnedreniiu-onlain-formata-sda-G26C0000871
+G26C0000879	232543	ministerial	07-ministerial/103003000000-qriim/2026/1120-ob-utverzhdenii-kvalifikatsionnykh-trebovanii-k-dolzhnostiam-svi-G26C0000879
+G26F0000417	232544		
+P2600001031	232548		
+G26I000304A	232554		
+G26NH00157A	232556	government	06-government/162-kostanaiskoi-oblasti/2026/1119-ob-utverzhdenii-polozheniia-o-zhilishchnoi-komissii-pri-akimate-G26NH00157A
+P2600001037	232560		
+G26NNJ0009B	232562	local-kostanay	08-local-decisions/162-kostanaiskoi-oblasti/16201201-moskovskogo-selskogo-okruga/2026/1124-ob-ustanovlenii-aktsionernomu-obshchestvu-kachary-ruda-publichno-G26NNJ0009B
+G26KI07002A	232563	government	06-government/160-karagandinskoi-oblasti/2026/1124-ob-utverzhdenii-mest-razmeshcheniia-nestatsionarnykh-torgovykh-o-G26KI07002A
+G26DJ00376A	232564	government	06-government/154-almatinskoi-oblasti/2026/1123-ob-utverzhdenii-pravil-predostavleniia-kommunalnykh-uslug-po-ili-G26DJ00376A
+V2600040465	232565	ministerial	07-ministerial/103002000000-minfin/2026/1123-ob-utverzhdenii-pravil-i-srokov-realizatsii-pilotnogo-proekta-po-V2600040465
+G26NF00154A	232568	government	06-government/162-kostanaiskoi-oblasti/2026/1123-ob-ustanovlenii-publichnogo-servituta-tovarishchestvu-s-ogranich-G26NF00154A
+G26D0000144	232570		
+V2600040467	232572		
+G26BI11296A	232573	government	06-government/152-akmolinskoi-oblasti/2026/1120-ob-ustanovlenii-publichnogo-servituta-tovarishchestvu-s-ogranich-G26BI11296A
+V2600040470	232575		
+G26SCJ0007B	232577	local-north-kazakhstan	08-local-decisions/165-severo-kazakhstanskoi-oblasti/16500301-karatalskogo-selskogo-okruga/2026/1123-ob-ustanovlenii-tovarishchestvu-s-ogranichennoi-otvetstvennostiu-G26SCJ0007B
+G26SCJ0008B	232578	local-north-kazakhstan	08-local-decisions/165-severo-kazakhstanskoi-oblasti/16500301-karatalskogo-selskogo-okruga/2026/1123-ob-ustanovlenii-tovarishchestvu-s-ogranichennoi-otvetstvennostiu-G26SCJ0008B
+V2600040472	232580	ministerial	07-ministerial/103047000000-ecogeo/2026/1123-ob-utverzhdenii-pravil-klimaticheskogo-finansirovaniia-V2600040472
+V2600040476	232583		
+G26L000242A	232586		
+G26L000241A	232587		
+P2600001040	232588	government	06-government/103-pravitelstvo/2026/1123-o-nekotorykh-voprosakh-ustanovleniia-iziatiia-iz-natsionalnogo-r-P2600001040
+P2600001042	232590		
+G26UF00304A	232593	government	06-government/166-turkestanskoi-oblasti/2026/1124-ob-utverzhdenii-tarifov-na-okazanie-spetsialnykh-sotsialnykh-usl-G26UF00304A
+G26BP04245A	232598		
+P2600001037-232602	232602		
+P2600001043	232604		
