@@ -2953,7 +2953,7 @@ V99R000063_	3311	local-almaty-city	08-local-decisions/155-g-almaty/15500000-g-al
 V99R000064_	3312		
 P990000331_	3313	codes	20-international/1999/0330-ob-utverzhdenii-soglasheniia-mezhdu-pravitelstvom-respubliki-kaz-P990000331_
 P990000832_	3314	government	06-government/103-pravitelstvo/1999/0622-ob-utverzhdenii-soglasheniia-mezhdu-ministerstvom-nauki-akademie-P990000832_
-P990000836_	3315		
+P990000836_	3315	government	06-government/103-pravitelstvo/1999/0622-ob-utverzhdenii-pravil-ob-organizatsii-professionalnoi-podgotovk-P990000836_
 P990000843_	3316	government	06-government/103-pravitelstvo/1999/0623-voprosy-komiteta-turizma-ministerstva-transporta-kommunikatsii-i-P990000843_
 P990000862_	3317	government	06-government/103-pravitelstvo/1999/0624-o-nekotorykh-voprosakh-okazaniia-posrednicheskoi-pomoshchi-grazh-P990000862_
 P960000649_	3318	government	06-government/103-pravitelstvo/1996/0526-ob-utverzhdenii-polozheniia-o-poriadke-provedeniia-konkursa-na-z-P960000649_
@@ -6202,7 +6202,7 @@ V010001465_	8700	ministerial	07-ministerial/103018000000-ministerstvo-nefti-i-ga
 V010001467_	8701	codes	90-unclassified/2001/0408-ob-utverzhdenii-dopolnenii-v-plan-schetov-bukhgalterskogo-ucheta-V010001467_
 V010001468_	8702	codes	90-unclassified/2001/0408-ob-utverzhdenii-dopolnenii-v-detalizirovannyi-plan-schetov-bukhg-V010001468_
 V010001469_	8703	codes	90-unclassified/2001/0214-kazakstan-respublikasynyn-ulttyk-banki-baskarmasynyn-1999-zhylgy-V010001469_
-V010001473_	8704		
+V010001473_	8704	government	06-government/117-natsionalnyi-bank/2001/0303-ob-utverzhdenii-pravil-o-poriadke-soglasovaniia-rukovodiashchikh-V010001473_
 V010001478_	8705		
 P1100001262	8706	government	06-government/103-pravitelstvo/2011/1101-o-reorganizatsii-respublikanskogo-gosudarstvennogo-kazennogo-pre-P1100001262
 P010000567_	8708	government	06-government/103-pravitelstvo/2001/0426-o-realizatsii-ukaza-prezidenta-respubliki-kazakhstan-ot-28-iiuli-P010000567_
@@ -6427,7 +6427,7 @@ V01T000416_	9057	local-atyrau	08-local-decisions/156-atyrauskoi-oblasti/15600000
 V01T000463_	9058	local-atyrau	08-local-decisions/156-atyrauskoi-oblasti/15600000-atyrauskoi-oblasti/2001/0306-ob-otmene-zapretnykh-dnei-dnevok-lova-rybakam-liubiteliam-V01T000463_
 Z010000204_	9059		
 Z010000205_	9060		
-V010001527_	9062		
+V010001527_	9062	government	06-government/117-natsionalnyi-bank/2001/0419-ob-utverzhdenii-instruktsii-po-raschetu-sobstvennogo-kapitala-i-V010001527_
 V01T000469_	9064	local-joint	08-local-decisions/joint/156000000001-156000000002/2001/0316-ob-otnesenii-poselka-kulsary-zhylyoiskogo-raiona-atyrauskoi-obla-V01T000469_
 V01V0000510	9065		
 V01Z000842_	9066	local-west-kazakhstan	08-local-decisions/159-zapadno-kazakhstanskoi-oblasti/15900000-zapadno-kazakhstanskoi-oblasti/2001/0422-ob-utverzhdenii-pravil-predostavleniia-kreditov-na-podderzhku-i-V01Z000842_
@@ -10777,7 +10777,7 @@ P030000910_	16838	government	06-government/103-pravitelstvo/2003/0907-ob-utverzh
 V03M0001508	16846	government	06-government/163-mangistauskoi-oblasti/2003/0728-2003-zhylga-arnalgan-koship-kelu-kvotasy-boiynsha-kelgen-oralman-V03M0001508
 P030000903_	16847	government	06-government/103-pravitelstvo/2003/0904-o-plane-meropriiatii-po-realizatsii-programmy-pravitelstva-respu-P030000903_
 P030000918_	16849	government	06-government/103-pravitelstvo/2003/0909-ob-utverzhdenii-razmera-lgotnoi-tseny-na-zemelnye-uchastki-selsk-P030000918_
-V030002468_	16850		
+V030002468_	16850	ministerial	07-ministerial/103001000000-adilet/2003/0819-ob-utverzhdenii-polozheniia-o-stazherakh-notariusov-i-priznanii-V030002468_
 V030002472_	16851		
 V030002474_	16852		
 V030002476_	16853		
@@ -12677,7 +12677,7 @@ V040002877_	19935
 V040002878_	19936		
 V040002879_	19937		
 V040002880_	19938		
-V040002881_	19939		
+V040002881_	19939	ministerial	07-ministerial/103001000000-adilet/2004/0524-ob-utverzhdenii-pravil-prokhozhdeniia-attestatsii-chastnymi-nota-V040002881_
 V04A000331_	19940	government	06-government/151-goroda-astany/2004/0505-o-sozdanii-komissii-po-vydache-razreshenii-na-privlechenie-inost-V04A000331_
 V04KD001519	19941	local-karaganda	08-local-decisions/160-karagandinskoi-oblasti/16000800-g-balkhasha/2004/0413-ob-utverzhdenii-pravil-privatizatsii-gosudarstvennogo-zhilishchn-V04KD001519
 Z040000553_	19951		
@@ -28684,7 +28684,7 @@ V06T0002468	42007	government	06-government/156-atyrauskoi-oblasti/2006/0620-o-pr
 V080005325_	42009	government	06-government/109-agentstvo-respubliki-kazakhstan-po-regulirovanii/2008/0822-ob-utverzhdenii-pravil-rascheta-prudentsialnogo-normativa-dlia-o-V080005325_
 V080005337_	42010		
 V080005338_	42011		
-V080005342_	42012		
+V080005342_	42012	ministerial	07-ministerial/103012000000-moa/2008/0912-ob-utverzhdenii-pravil-attestatsii-proizvoditelei-originalnykh-e-V080005342_
 V080005344_	42013		
 V080005345_	42014		
 V08CI000071	42015	local-aktobe	08-local-decisions/153-aktiubinskoi-oblasti/15300900-mugalzharskogo-raiona/2008/0926-o-vyplate-sotsialnoi-pomoshchi-na-priobretenie-topliva-spetsiali-V08CI000071
@@ -31088,7 +31088,7 @@ P090000322_	44800
 V090005588_	44801		
 V090005589_	44802	ministerial	07-ministerial/103002000000-minfin/2009/0212-ob-utverzhdenii-pravil-osushchestvleniia-monitoringa-sdelok-V090005589_
 V090005590_	44803		
-V090005591_	44804		
+V090005591_	44804	ministerial	07-ministerial/103012000000-moa/2009/0304-ob-utverzhdenii-pravil-attestatsii-aprobatorov-pravil-attestatsi-V090005591_
 V090005592_	44805		
 V09KR000136	44806	government	06-government/160-karagandinskoi-oblasti/2009/0224-ob-utverzhdenii-perechnia-predpriiatii-organizatsii-uchrezhdenii-V09KR000136
 V09KD000137	44807	government	06-government/160-karagandinskoi-oblasti/2009/0219-o-nekotorykh-merakh-po-zashchite-prav-intellektualnoi-sobstvenno-V09KD000137
@@ -31108,7 +31108,7 @@ P090000334_	44822
 P090000335_	44823		
 P090000336_	44824	government	06-government/103-pravitelstvo/2009/0316-ob-utverzhdenii-pravil-litsenzirovaniia-i-kvalifikatsionnykh-tre-P090000336_
 P090000337_	44825	government	06-government/103-pravitelstvo/2009/0317-ob-utverzhdenii-norm-snabzheniia-voennym-imushchestvom-dlia-boev-P090000337_
-V090005593_	44828		
+V090005593_	44828	ministerial	07-ministerial/103005000000-ministerstvo-ekonomiki-i-biudzhetnogo-planirovan/2009/0302-ob-utverzhdenii-trebovanii-k-razrabotke-i-ekspertize-tekhniko-ek-V090005593_
 V09GE000075	44829		
 V09KC000076	44830	local-karaganda	08-local-decisions/160-karagandinskoi-oblasti/16000500-g-temirtau/2009/0312-o-stoimosti-razovykh-talonov-dlia-fizicheskikh-lits-deiatelnost-V09KC000076
 V09NE000082	44831	government	06-government/162-kostanaiskoi-oblasti/2009/0218-ob-organizatsii-obemakh-vidakh-i-usloviiakh-obshchestvennykh-rab-V09NE000082
@@ -34236,7 +34236,7 @@ V09DP000097	48265
 V09MG000061	48267		
 V09MA000117	48268		
 V09MB000119	48269	government	06-government/joint/163003000001-163003000002/2009/0907-zhanaozen-kalasy-shagynaudandarynyn-koshelerine-at-koiu-turaly-V09MB000119
-P090001654_	48272		
+P090001654_	48272	government	06-government/103-pravitelstvo/2009/1023-ob-utverzhdenii-tipovoi-struktury-mestnogo-gosudarstvennogo-upra-P090001654_
 P090001655_	48273		
 P090001668_	48274	government	06-government/103-pravitelstvo/2009/1026-ob-utverzhdenii-standarta-gosudarstvennoi-uslugi-registratsiia-i-P090001668_
 P090001669_	48275	government	06-government/103-pravitelstvo/2009/1026-ob-utverzhdenii-standarta-gosudarstvennoi-uslugi-vydacha-adresny-P090001669_
@@ -46435,7 +46435,7 @@ V11PIC00141	61090	local-pavlodar	08-local-decisions/164-pavlodarskoi-oblasti/164
 V11PII00142	61091	local-pavlodar	08-local-decisions/164-pavlodarskoi-oblasti/16400900-raiona-akkuly/2011/0928-lebiazhi-audany-maikaragai-auyldyk-okrugine-karasty-maikaragai-a-V11PII00142
 V11PID00143	61092	local-pavlodar	08-local-decisions/164-pavlodarskoi-oblasti/16400900-raiona-akkuly/2011/1024-lebiazhi-audany-lebiazhi-auyldyk-okrugine-karasty-akku-auylynyn-V11PID00143
 V11PIF00144	61093	local-pavlodar	08-local-decisions/164-pavlodarskoi-oblasti/16401200-shcherbaktinskogo-raiona/2011/0930-lebiazhi-audanynyn-sharbakty-auyldyk-okrugine-karasty-sharbakty-V11PIF00144
-P1100001236	61094		
+P1100001236	61094	government	06-government/103-pravitelstvo/2011/1031-ob-utverzhdenii-pravil-razrabotki-utverzhdeniia-strategii-razvit-P1100001236
 P1100001243	61095		
 P1100001245	61096		
 P1100001249	61097		
@@ -47886,7 +47886,7 @@ V11BL000158	62543	government	06-government/152-akmolinskoi-oblasti/2011/1205-ob-
 V11BN000169	62544	local-akmola	08-local-decisions/152-akmolinskoi-oblasti/15201500-zerendinskogo-raiona/2011/1129-ob-organizatsii-i-obespechenii-v-ianvare-marte-2012-goda-pripisk-V11BN000169
 P1100001504	62545	government	06-government/103-pravitelstvo/2011/1208-ob-utverzhdenii-pravil-raspredeleniia-resursa-numeratsii-i-vydel-P1100001504
 P1100001604	62546	government	06-government/103-pravitelstvo/2011/1226-ob-utverzhdenii-pravil-komplektovaniia-khraneniia-ucheta-i-ispol-P1100001604
-U1100000196	62547		
+U1100000196	62547	codes	05-presidential/2011/1214-ob-utverzhdenii-standartov-gosudarstvennykh-uslug-natsionalnogo-U1100000196
 V11BC000165	62548	local-akmola	08-local-decisions/152-akmolinskoi-oblasti/15200400-akkolskogo-raiona/2011/1206-ob-organizatsii-i-obespechenii-v-ianvare-marte-2012-goda-pripisk-V11BC000165
 V11BE000176	62549	government	06-government/152-akmolinskoi-oblasti/2011/1206-ob-organizatsii-obshchestvennykh-rabot-v-atbasarskom-raione-na-2-V11BE000176
 V11G0001802	62550	government	06-government/joint/158000000001-158000000002/2011/1123-ob-izmenenii-administrativnogo-podchineniia-naselennykh-punktov-V11G0001802
@@ -48453,7 +48453,7 @@ P1200000102	63122	codes	20-international/2012/0118-ob-utverzhdenii-soglasheniia-
 P1200000109	63123	government	06-government/103-pravitelstvo/2012/0119-ob-utverzhdenii-tipovykh-pravil-priema-na-obuchenie-v-organizats-P1200000109
 P1200000130	63124	government	06-government/103-pravitelstvo/2012/0119-ob-utverzhdenii-tipovykh-pravil-priema-na-obuchenie-v-organizats-P1200000130
 P1200000148	63125	government	06-government/103-pravitelstvo/2012/0121-ob-utverzhdenii-pravil-vezda-i-prebyvaniia-immigrantov-v-respubl-P1200000148
-P1200000162	63126		
+P1200000162	63126	government	06-government/103-pravitelstvo/2012/0125-ob-utverzhdenii-kvalifikatsionnykh-trebovanii-prediavliaemykh-k-P1200000162
 V1100007133	63127	ministerial	07-ministerial/103001000000-adilet/2011/0627-ob-utverzhdenii-reglamentov-gosudarstvennykh-uslug-v-sfere-intel-V1100007133
 V1100007376	63128	ministerial	07-ministerial/123000000000-agentstvo-respubliki-kazakhstan-po-delam-stroite/2011/1212-ob-utverzhdenii-metodiki-rascheta-smety-raskhodov-na-soderzhanie-V1100007376
 V1100007407	63129		
@@ -48557,7 +48557,7 @@ P1200000187	63240
 P1200000204	63242	government	06-government/103-pravitelstvo/2012/0204-ob-utverzhdenii-pravil-vypolneniia-garantii-gosudarstva-poluchat-P1200000204
 P1200000207	63243	government	06-government/103-pravitelstvo/2012/0206-ob-utverzhdenii-pravil-prisvoeniia-statusa-mezhdunarodnykh-shkol-P1200000207
 P1200000208	63244	government	06-government/103-pravitelstvo/2012/0207-ob-utverzhdenii-pravil-prediavleniia-podtverzhdeniia-svoei-plate-P1200000208
-P1200000209	63245		
+P1200000209	63245	government	06-government/103-pravitelstvo/2012/0207-ob-utverzhdenii-pravil-provedeniia-religiovedcheskoi-ekspertizy-P1200000209
 P1200000210	63246		
 P1200000212	63247		
 P1200000213	63248		
@@ -49532,7 +49532,7 @@ V1200007478	64331	ministerial	07-ministerial/103016000000-enbek/2012/0301-ob-utv
 V1200007482	64332	ministerial	07-ministerial/103006000000-ministerstvo-obrazovaniia-i-nauki/2012/0319-o-zavershenii-2011-2012-uchebnogo-goda-i-provedenii-ekzamenov-uc-V1200007482
 V1200007483	64333	ministerial	07-ministerial/103006000000-ministerstvo-obrazovaniia-i-nauki/2012/0320-ob-utverzhdenii-pravil-ucheta-otchetov-i-informatsii-o-postanovk-V1200007483
 V1200007491	64334		
-V1200007493	64335		
+V1200007493	64335	ministerial	07-ministerial/joint/103002000000-103005000000/2012/0228-ob-utverzhdenii-struktury-form-perechnia-pokazatelei-planov-razv-V1200007493
 V12A0000717	64336	government	06-government/151-goroda-astany/2012/0326-o-provedenii-prizyva-grazhdan-na-srochnuiu-voinskuiu-sluzhbu-v-a-V12A0000717
 V12CH000150	64337	government	06-government/153-aktiubinskoi-oblasti/2012/0312-ob-organizatsii-i-finansirovanii-sotsialnykh-rabochikh-mest-V12CH000150
 V12DF000092	64338	government	06-government/154-almatinskoi-oblasti/2012/0203-ob-organizatsii-obshchestvennykh-rabot-po-balkhashskomu-raionu-V12DF000092
@@ -49707,7 +49707,7 @@ V1200007511	64517
 V1200007527	64518	government	06-government/117-natsionalnyi-bank/2012/0224-ob-utverzhdenii-pravil-primeneniia-prinuditelnykh-mer-k-litsam-o-V1200007527
 V1200007528	64519	ministerial	07-ministerial/103012000000-moa/2012/0313-ob-utverzhdenii-obraztsov-formennoi-odezhdy-bez-pogon-gosudarstv-V1200007528
 V1200007529	64520		
-V1200007530	64521		
+V1200007530	64521	ministerial	07-ministerial/joint/103002000000-103005000000/2012/0228-ob-utverzhdenii-struktury-form-perechnia-pokazatelei-otcheta-po-V1200007530
 V12CG000140	64522	government	06-government/153-aktiubinskoi-oblasti/2012/0402-ob-ocherednom-prizyve-grazhdan-1985-1994-godov-rozhdeniia-na-sro-V12CG000140
 V12CD000144	64523	government	06-government/153-aktiubinskoi-oblasti/2012/0327-ob-ustanovlenii-dopolnitelnogo-perechnia-lits-otnosiashchikhsia-V12CD000144
 V12CD000145	64524	local-aktobe	08-local-decisions/153-aktiubinskoi-oblasti/15300500-baiganinskogo-raiona/2012/0328-o-predostavlenii-mer-sotsialnoi-podderzhki-spetsialistam-zdravoo-V12CD000145
@@ -50319,7 +50319,7 @@ V12ZD000129	65175
 V12ZA000228	65176		
 U1200000302	65177		
 V1200007514	65178		
-V1200007515	65179		
+V1200007515	65179	ministerial	07-ministerial/103001000000-adilet/2012/0224-ob-utverzhdenii-formy-resheniia-attestatsionnoi-komissii-i-prizn-V1200007515
 V1200007516	65180	ministerial	07-ministerial/103001000000-adilet/2012/0224-ob-utverzhdenii-pravil-po-prodleniiu-sroka-deistviia-innovatsion-V1200007516
 V1200007518	65181	ministerial	07-ministerial/103001000000-adilet/2012/0224-ob-utverzhdenii-pravil-sostavleniia-oformleniia-i-rassmotreniia-V1200007518
 V12A0000723	65182		
@@ -51623,7 +51623,7 @@ P1200000930	66607
 P1200000932	66608	government	06-government/103-pravitelstvo/2012/0712-ob-utverzhdenii-pravil-organizatsii-i-funktsionirovaniia-roznich-P1200000932
 V12PE000111	66610	local-pavlodar	08-local-decisions/164-pavlodarskoi-oblasti/16400500-baianaulskogo-raiona/2012/0618-baianauyl-audany-muktazh-azamattarynyn-zhekelegen-sanattaryna-le-V12PE000111
 Z1200000034	66611		
-P1200000940	66613		
+P1200000940	66613	government	06-government/103-pravitelstvo/2012/0716-ob-utverzhdenii-pravil-podtverzhdeniia-vnedreniia-rezultata-nauc-P1200000940
 P1200000942	66614	government	06-government/103-pravitelstvo/2012/0717-ob-utverzhdenii-perechnia-mestnostei-sluzhba-v-kotorykh-daet-voe-P1200000942
 V12TF000133	66616	government	06-government/156-atyrauskoi-oblasti/2012/0626-ob-okazanii-ezhemesiachnoi-materialnoi-pomoshchi-V12TF000133
 V12TA000167	66617	government	06-government/156-atyrauskoi-oblasti/2012/0703-ob-okazanii-ezhemesiachnoi-materialnoi-pomoshchi-V12TA000167
@@ -52054,7 +52054,7 @@ V12SA000229	67066	government	06-government/165-severo-kazakhstanskoi-oblasti/201
 V12Z0003085	67067	government	06-government/159-zapadno-kazakhstanskoi-oblasti/2012/0710-ob-utverzhdenii-pravil-peredachi-kommunalnogo-imushchestva-v-imu-V12Z0003085
 V12C0003407	67068	local-aktobe	08-local-decisions/153-aktiubinskoi-oblasti/15300000-aktiubinskoi-oblasti/2012/0727-o-pravilakh-obshchego-vodopolzovaniia-na-vodnykh-obektakh-aktiub-V12C0003407
 V12ZB000136	67069		
-P1200001017	67070		
+P1200001017	67070	government	06-government/103-pravitelstvo/2012/0802-ob-utverzhdenii-pravil-vozmeshcheniia-chasti-zatrat-subektov-ind-P1200001017
 P1200001026	67071		
 P1200001027	67072		
 P1200001033	67073	government	06-government/103-pravitelstvo/2012/0808-ob-utverzhdenii-standartov-gosudarstvennykh-uslug-v-oblasti-okhr-P1200001033
@@ -53145,7 +53145,7 @@ V12UF002114	68237
 V12UM002116	68238	local-turkestan	08-local-decisions/166-turkestanskoi-oblasti/16601100-tolebiiskogo-raiona/2012/0928-ob-utverzhdenii-razmera-i-poriadka-okazaniia-zhilishchnoi-pomosh-V12UM002116
 P1200001336	68241		
 P1200001345	68244	government	06-government/103-pravitelstvo/2012/1024-ob-utverzhdenii-pravil-provedeniia-rassledovaniia-i-ucheta-tekhn-P1200001345
-P1200001346	68245		
+P1200001346	68245	government	06-government/103-pravitelstvo/2012/1024-ob-utverzhdenii-normativov-energopotrebleniia-i-priznanii-utrati-P1200001346
 P1200001348	68247	government	06-government/103-pravitelstvo/2012/1024-ob-utverzhdenii-pravil-vzryvobezopasnosti-toplivopodachi-dlia-pr-P1200001348
 P1200001349	68248		
 P1200001350	68249	government	06-government/103-pravitelstvo/2012/1024-ob-utverzhdenii-pravil-organizatsii-tsentralizovannykh-torgov-el-P1200001350
@@ -53589,7 +53589,7 @@ P1200001469	68712
 P1200001470	68713		
 P1200001471	68714		
 P1200001472	68715		
-P1200001473	68716		
+P1200001473	68716	government	06-government/103-pravitelstvo/2012/1121-ob-utverzhdenii-pravil-rassmotreniia-i-otbora-tselevykh-transfer-P1200001473
 P1200001474	68717		
 V1200008077	68719	ministerial	07-ministerial/103017000000-ministerstvo-industrii-i-novykh-tekhnologii/2012/1005-ob-utverzhdenii-reglamentov-elektronnykh-gosudarstvennykh-uslug-V1200008077
 V1200008086	68720		
@@ -53626,7 +53626,7 @@ V1200008057	68753	ministerial	07-ministerial/103017000000-ministerstvo-industrii
 V1200008063	68754	ministerial	07-ministerial/103017000000-ministerstvo-industrii-i-novykh-tekhnologii/2012/0928-ob-utverzhdenii-pravil-provedeniia-attestatsii-i-pereattestatsii-V1200008063
 V1200008064	68755	ministerial	07-ministerial/103010000000-dsm/2012/1002-ob-utverzhdenii-standartov-akkreditatsii-meditsinskikh-organizat-V1200008064
 V1200008073	68756	ministerial	07-ministerial/103017000000-ministerstvo-industrii-i-novykh-tekhnologii/2012/1003-ob-utverzhdenii-formy-svidetelstva-ob-akkreditatsii-v-oblasti-en-V1200008073
-V1200008076	68757		
+V1200008076	68757	ministerial	07-ministerial/joint/103002000000-103005000000/2012/1015-ob-utverzhdenii-struktury-razdelov-form-perechnia-pokazatelei-pl-V1200008076
 V1200008079	68758		
 V1200008089	68759	government	06-government/112-tsentralnaia-izbiratelnaia-komissiia-respubliki/2012/1023-ob-utverzhdenii-instruktsii-po-osnashcheniiu-pomeshcheniia-dlia-V1200008089
 V1200008099	68760	ministerial	07-ministerial/103016000000-enbek/2012/1101-ob-utverzhdenii-edinogo-tarifno-kvalifikatsionnogo-spravochnika-V1200008099
@@ -53792,7 +53792,7 @@ P1200001525	68934
 P1200001536	68937		
 P1200001537	68938	government	06-government/103-pravitelstvo/2012/1204-ob-utverzhdenii-minimalnykh-pokazatelei-otsenki-plemennykh-zavod-P1200001537
 V12BN003518	68939		
-V1200008094	68941		
+V1200008094	68941	ministerial	07-ministerial/103002000000-minfin/2012/1018-ob-utverzhdenii-pravil-nachisleniia-i-vyplaty-premii-gosudarstva-V1200008094
 V1200008101	68942	ministerial	07-ministerial/107000000000-prokuror/2012/1112-ob-utverzhdenii-tsentralizovannogo-banka-dannykh-ob-administrati-V1200008101
 V1200008121	68943	ministerial	07-ministerial/103003000000-qriim/2012/1109-ob-utverzhdenii-reglamenta-gosudarstvennoi-uslugi-oformlenie-dok-V1200008121
 V12CA003455	68944		
@@ -56574,7 +56574,7 @@ V13CM003553	71962
 V13CJ003554	71963		
 V13GJ001912	71964		
 P1300000328	71966		
-P1300000332	71970		
+P1300000332	71970	government	06-government/103-pravitelstvo/2013/0411-ob-utverzhdenii-pravil-predstavleniia-uvedomleniia-o-vvoze-vyvoz-P1300000332
 P1300000335	71972	government	06-government/103-pravitelstvo/2013/0411-ob-utverzhdenii-pravil-provedeniia-okhotnichego-minimuma-respubl-P1300000335
 P1300000337	71974		
 P1300000339	71976		
@@ -57514,7 +57514,7 @@ V13M0002253	73050	government	06-government/163-mangistauskoi-oblasti/2013/0516-o
 V13ZC003298	73051	government	06-government/159-zapadno-kazakhstanskoi-oblasti/2013/0520-ob-opredelenii-optimalnykh-srokov-nachala-i-zaversheniia-posevny-V13ZC003298
 Z1300000104	73052		
 P1300000594	73053		
-P1300000608	73054		
+P1300000608	73054	government	06-government/103-pravitelstvo/2013/0618-ob-utverzhdenii-bazovoi-struktury-mestnogo-gosudarstvennogo-upra-P1300000608
 P1300000618	73058		
 P1300000619	73059		
 P1300000624	73062	government	06-government/103-pravitelstvo/2013/0619-ob-utverzhdenii-perechnia-gosudarstvennykh-uslug-okazyvaemykh-v-P1300000624
@@ -57778,7 +57778,7 @@ V13KI002347	73367
 V13KM002348	73368		
 V13N0004178	73369	government	06-government/162-kostanaiskoi-oblasti/2013/0617-ob-ustanovlenii-zon-sanitarnoi-okhrany-khoziaistvenno-pitevogo-v-V13N0004178
 P1300000717	73377		
-V1300008548	73379		
+V1300008548	73379	ministerial	07-ministerial/joint/103002000000-103005000000/2013/0604-ob-utverzhdenii-struktury-razdelov-form-perechnia-pokazatelei-ot-V1300008548
 V1300008560	73380	ministerial	07-ministerial/103013000000-ministerstvo-transporta-i-kommunikatsii/2013/0621-ob-utverzhdenii-pravil-okazaniia-neskolkikh-gosudarstvennykh-usl-V1300008560
 V1300008561	73381		
 V1300008562	73382	government	06-government/117-natsionalnyi-bank/2013/0527-ob-ustanovlenii-perioda-parallelnogo-obrashcheniia-banknot-nomin-V1300008562
@@ -58232,7 +58232,7 @@ P1300000790	73860
 P1300000791	73861		
 P1300000797	73865	government	06-government/103-pravitelstvo/2013/0806-ob-utverzhdenii-pravil-vzaimodeistviia-edinogo-kontakt-tsentra-p-P1300000797
 P1300000798	73866		
-P1300000799	73867		
+P1300000799	73867	government	06-government/103-pravitelstvo/2013/0806-ob-utverzhdenii-pravil-otbora-gosudarstvennykh-uslug-podlezhashc-P1300000799
 V13K0002380	73869	government	06-government/160-karagandinskoi-oblasti/2013/0715-ob-utverzhdenii-gosudarstvennogo-obrazovatelnogo-zakaza-na-podgo-V13K0002380
 V13LG004486	73870		
 V13PK003588	73871		
@@ -58728,7 +58728,7 @@ V13SE002361	74452
 V13SB002362	74453		
 V13SD002363	74454		
 V13SA002365	74455	government	06-government/165-severo-kazakhstanskoi-oblasti/2013/0913-ob-opredelenii-mest-v-gorode-petropavlovske-dlia-razmeshcheniia-V13SA002365
-P1300000991	74456		
+P1300000991	74456	government	06-government/103-pravitelstvo/2013/0923-ob-utverzhdenii-perechnia-gosudarstvennykh-uslug-podlezhashchikh-P1300000991
 P1300000992	74457		
 V13LC004516	74458		
 V13BQ003806	74459		
@@ -60431,7 +60431,7 @@ P1300001432	76397
 P1300001433	76398		
 P1300001434	76399	government	06-government/103-pravitelstvo/2013/1230-ob-utverzhdenii-osnovnykh-polozhenii-generalnoi-skhemy-organizat-P1300001434
 P1400000851	76404		
-P1300001448	76410		
+P1300001448	76410	government	06-government/103-pravitelstvo/2013/1231-ob-utverzhdenii-standartov-gosudarstvennykh-uslug-v-oblasti-bukh-P1300001448
 P1300001456	76416	government	06-government/103-pravitelstvo/2013/1231-ob-utverzhdenii-standarta-gosudarstvennoi-uslugi-provedenie-kval-P1300001456
 P1300001460	76419		
 P1300001461	76420	government	06-government/103-pravitelstvo/2013/1231-ob-utverzhdenii-naturalnykh-norm-obespecheniia-spetsialnoi-formo-P1300001461
@@ -60636,10 +60636,10 @@ P1300001537	76648
 P1300001538	76649	government	06-government/103-pravitelstvo/2013/1231-voprosy-agentstva-respubliki-kazakhstan-po-zashchite-prav-potreb-P1300001538
 P1300001541	76652		
 P1300001542	76653	government	06-government/103-pravitelstvo/2013/1231-ob-utverzhdenii-standartov-gosudarstvennykh-uslug-v-oblasti-zhiv-P1300001542
-P1300001545	76654		
+P1300001545	76654	government	06-government/103-pravitelstvo/2013/1231-ob-utverzhdenii-pravil-provedeniia-prezidentskikh-testov-fiziche-P1300001545
 P1300001548	76656		
 P1300001551	76659	government	06-government/103-pravitelstvo/2013/1231-o-strategicheskom-plane-ministerstva-kultury-respubliki-kazakhst-P1300001551
-P1300001552	76660		
+P1300001552	76660	government	06-government/103-pravitelstvo/2013/1231-ob-utverzhdenii-standarta-gosudarstvennoi-uslugi-vydacha-litsenz-P1300001552
 P1400000002	76661		
 V13B0003981	76664	local-akmola	08-local-decisions/152-akmolinskoi-oblasti/15200000-akmolinskoi-oblasti/2013/1213-ob-utverzhdenii-pravil-obshchego-vodopolzovaniia-v-akmolinskoi-o-V13B0003981
 V1300008971	76665	ministerial	07-ministerial/103006000000-ministerstvo-obrazovaniia-i-nauki/2013/1118-ob-utverzhdenii-perechnia-uchebnikov-uchebno-metodicheskikh-komp-V1300008971
@@ -61685,7 +61685,7 @@ V14UL002555	77782	government	06-government/166-turkestanskoi-oblasti/2014/0128-o
 V14VE003193	77783	government	06-government/157-vostochno-kazakhstanskoi-oblasti/2014/0205-ob-organizatsii-oplachivaemykh-obshchestvennykh-rabot-v-2014-god-V14VE003193
 V14VI003194	77784		
 P1400000167	77785	government	06-government/103-pravitelstvo/2014/0228-ob-usloviiakh-kreditovaniia-oblastnykh-biudzhetov-biudzhetov-gor-P1400000167
-P1400000175	77786		
+P1400000175	77786	government	06-government/103-pravitelstvo/2014/0304-ob-utverzhdenii-standartov-gosudarstvennykh-uslug-okazyvaemykh-m-P1400000175
 P1400000177	77787	government	06-government/103-pravitelstvo/2014/0304-ob-utverzhdenii-standartov-gosudarstvennykh-uslug-okazyvaemykh-m-P1400000177
 P1400000184	77790	government	06-government/103-pravitelstvo/2014/0305-ob-utverzhdenii-gosudarstvennoi-kvoty-respubliki-kazakhstan-na-n-P1400000184
 P1400000186	77791	government	06-government/103-pravitelstvo/2014/0305-ob-utverzhdenii-standarta-gosudarstvennoi-uslugi-attestatsiia-ek-P1400000186
@@ -63076,7 +63076,7 @@ V1400009335	79279	ministerial	07-ministerial/103016000000-enbek/2014/0407-ob-utv
 V14S0002682	79280	local-north-kazakhstan	08-local-decisions/165-severo-kazakhstanskoi-oblasti/16500000-severo-kazakhstanskoi-oblasti/2014/0328-ob-utverzhdenii-reglamenta-severo-kazakhstanskogo-oblastnogo-mas-V14S0002682
 V14UK002646	79281		
 V14N0004628	79282		
-V1400009222	79283		
+V1400009222	79283	ministerial	07-ministerial/130000000000-agentstvo-respubliki-kazakhstan-po-delam-sporta/2014/0304-ob-utverzhdenii-reglamentov-gosudarstvennykh-uslug-v-sfere-loter-V1400009222
 P1400000397	79284	government	06-government/103-pravitelstvo/2014/0425-ob-ustanovlenii-kvoty-na-privlechenie-inostrannoi-rabochei-sily-P1400000397
 V1400009340	79285	ministerial	07-ministerial/128000000000-agentstvo-respubliki-kazakhstan-po-delam-religii/2014/0318-ob-utverzhdenii-reglamentov-gosudarstvennykh-uslug-v-sfere-relig-V1400009340
 V14GK002195	79286	local-zhambyl	08-local-decisions/158-zhambylskoi-oblasti/15801200-shuskogo-raiona/2014/0331-ob-utverzhdenii-reglamenta-shuskogo-raionnogo-maslikhata-V14GK002195
@@ -63989,7 +63989,7 @@ V14DI002714	80232
 P1400000542	80233	government	06-government/103-pravitelstvo/2014/0526-ob-utverzhdenii-pravil-opredeleniia-limitov-raskhodov-administra-P1400000542
 V14VE003364	80234	local-east-kazakhstan	08-local-decisions/157-vostochno-kazakhstanskoi-oblasti/15700600-abaiskogo-raiona/2014/0422-ob-utverzhdenii-pravil-provedeniia-razdelnykh-skhodov-mestnogo-s-V14VE003364
 V14DL002715	80235		
-P1400000541	80236		
+P1400000541	80236	government	06-government/103-pravitelstvo/2014/0526-ob-utverzhdenii-pravil-razrabotki-i-korrektirovki-provedeniia-ne-P1400000541
 V14DR002716	80237		
 V14DH002717	80238		
 Z1400000205	80239	codes	20-international/2014/0526-o-ratifikatsii-soglasheniia-mezhdu-respublikoi-kazakhstan-i-ross-Z1400000205
@@ -64202,7 +64202,7 @@ V14PJ003843	80446	government	06-government/164-pavlodarskoi-oblasti/2014/0515-ob
 V14NE004772	80447	government	06-government/162-kostanaiskoi-oblasti/2014/0424-ob-opredelenii-perechnia-dolzhnostei-spetsialistov-v-oblasti-sot-V14NE004772
 P1400000599	80448		
 V14SK002813	80449	government	06-government/165-severo-kazakhstanskoi-oblasti/2014/0504-ob-opredelenii-srokov-predostavleniia-zaiavki-na-vkliuchenie-v-s-V14SK002813
-P1400000586	80450		
+P1400000586	80450	government	06-government/103-pravitelstvo/2014/0530-ob-utverzhdenii-standartov-gosudarstvennykh-uslug-okazyvaemykh-m-P1400000586
 P1400000553	80451		
 V14N0004784	80452	government	06-government/162-kostanaiskoi-oblasti/2014/0430-ob-utverzhdenii-reglamentov-gosudarstvennykh-uslug-V14N0004784
 V14TD002926	80453	government	06-government/156-atyrauskoi-oblasti/2014/0526-ob-utverzhdenii-pravil-ispolzovaniia-beznadzornykh-zhivotnykh-po-V14TD002926
@@ -66915,7 +66915,7 @@ V14MF002501	83424
 V14P0004039	83425		
 V14KK002776	83426		
 V14KK002777	83427		
-V14K0002778	83428		
+V14K0002778	83428	government	06-government/160-karagandinskoi-oblasti/2014/0827-ob-utverzhdenii-reglamentov-gosudarstvennykh-uslug-i-priznanii-u-V14K0002778
 V14LF004766	83429	government	06-government/161-kyzylordinskoi-oblasti/2014/0827-ob-utverzhdenii-pravil-postuplenii-i-ispolzovaniia-beznadzornykh-V14LF004766
 V14DK002860	83430	local-almaty-oblast	08-local-decisions/154-almatinskoi-oblasti/15401500-karasaiskogo-raiona/2014/0908-ob-opredelenii-razmera-i-poriadka-okazaniia-zhilishchnoi-pomoshc-V14DK002860
 V14GE002332	83431	government	06-government/158-zhambylskoi-oblasti/2014/0902-ob-utverzhdenii-polozheniia-apparata-akima-selskikh-okrugov-kord-V14GE002332
@@ -68623,7 +68623,7 @@ V14NG005229	85159	local-kostanay	08-local-decisions/162-kostanaiskoi-oblasti/162
 P1400001310	85160		
 P1400001332	85162		
 V14AAZ00861	85163	local-astana	08-local-decisions/151-goroda-astany/15100000-goroda-astany/2014/1211-o-pravilakh-okazaniia-edinovremennoi-sotsialnoi-pomoshchi-otdeln-V14AAZ00861
-P1400001324	85164		
+P1400001324	85164	government	06-government/103-pravitelstvo/2014/1219-ob-utverzhdenii-pravil-vyplat-pozhiznennogo-ezhemesiachnogo-mate-P1400001324
 V14ABW00862	85165	government	06-government/151-goroda-astany/2014/1110-ob-utverzhdenii-polozheniia-o-gosudarstvennom-uchrezhdenii-uprav-V14ABW00862
 V14ABW00863	85166	government	06-government/151-goroda-astany/2014/1104-ob-utverzhdenii-reglamenta-gosudarstvennoi-uslugi-vydacha-litsen-V14ABW00863
 V14ZA003720	85167	local-west-kazakhstan	08-local-decisions/159-zapadno-kazakhstanskoi-oblasti/15900200-goroda-uralska/2014/1125-ob-utverzhdenii-pravil-opredeleniia-razmera-i-poriadka-okazaniia-V14ZA003720
@@ -70339,7 +70339,7 @@ V14VPP03660	86886	local-east-kazakhstan	08-local-decisions/157-vostochno-kazakhs
 V15PBH04316	86887	local-pavlodar	08-local-decisions/164-pavlodarskoi-oblasti/16400400-goroda-aksu/2015/0220-ob-ustanovlenii-ogranichitelnykh-meropriiatii-V15PBH04316
 U1400000979	86888		
 V15SJ003109	86889	government	06-government/165-severo-kazakhstanskoi-oblasti/2015/0114-o-nekotorykh-voprosakh-pooshchreniia-grazhdan-uchastvuiushchikh-V15SJ003109
-P1500000082	86891		
+P1500000082	86891	government	06-government/103-pravitelstvo/2015/0219-ob-utverzhdenii-pravil-ispolzovaniia-tselevykh-tekushchikh-trans-P1500000082
 P1500000070	86892	government	06-government/103-pravitelstvo/2015/0218-ob-utverzhdenii-pravil-ob-organizatsii-deiatelnosti-odnogo-okna-P1500000070
 V15UJ002999	86893	government	06-government/166-turkestanskoi-oblasti/2015/0114-o-pereimenovanii-gosudarstvennykh-uchrezhdenii-apparatov-akimov-V15UJ002999
 V15GA002531	86894	government	06-government/158-zhambylskoi-oblasti/2015/0116-ob-utverzhdenii-polozheniia-kommunalnogo-gosudarstvennogo-uchrez-V15GA002531
@@ -71790,7 +71790,7 @@ P1500000181	88338
 V15VQ003763	88339	government	06-government/157-vostochno-kazakhstanskoi-oblasti/2015/0226-ob-utverzhdenii-polozheniia-o-gosudarstvennom-uchrezhdenii-otdel-V15VQ003763
 V15VB003803	88340	local-east-kazakhstan	08-local-decisions/157-vostochno-kazakhstanskoi-oblasti/15700300-g-semei/2015/0226-ob-utverzhdenii-pravil-opredeleniia-razmera-i-poriadka-okazaniia-V15VB003803
 V15KI003018	88341	government	06-government/160-karagandinskoi-oblasti/2015/0224-o-predostavlenii-pomeshchenii-dlia-vstrech-s-izbirateliami-i-opr-V15KI003018
-P1500000184	88342		
+P1500000184	88342	government	06-government/103-pravitelstvo/2015/0402-ob-utverzhdenii-pravil-vydachi-udostovereniia-edinogo-obraztsa-r-P1500000184
 V15M0002657	88343		
 V15VQ003758	88344	local-east-kazakhstan	08-local-decisions/157-vostochno-kazakhstanskoi-oblasti/15701800-ulanskogo-raiona/2015/0226-ob-obrazovanii-izbiratelnykh-uchastkov-V15VQ003758
 V1500010535	88345	ministerial	07-ministerial/103036000000-energo/2015/0220-ob-utverzhdenii-pravil-provedeniia-tendera-na-stroitelstvo-gener-V1500010535
@@ -72986,7 +72986,7 @@ V15BR004772	89534	government	06-government/152-akmolinskoi-oblasti/2015/0327-ob-
 V15R0001161	89535		
 V15BK004785	89536	local-akmola	08-local-decisions/152-akmolinskoi-oblasti/15201200-esilskogo-raiona/2015/0331-o-povyshenii-stavki-zemelnogo-naloga-i-stavki-edinogo-zemelnogo-V15BK004785
 V15U0003150	89537	government	06-government/166-turkestanskoi-oblasti/2015/0320-o-vyplate-ezhemesiachnogo-denezhnogo-soderzhaniia-sportsmenam-iu-V15U0003150
-P1500000325	89538		
+P1500000325	89538	government	06-government/103-pravitelstvo/2015/0425-ob-utverzhdenii-pravil-ispolzovaniia-rezervov-pravitelstva-respu-P1500000325
 V15GG002643	89539	government	06-government/158-zhambylskoi-oblasti/2015/0408-ob-organizatsii-obshchestvennykh-rabot-na-2015-god-V15GG002643
 V15UA003152	89540		
 V15U0003169	89541	government	06-government/166-turkestanskoi-oblasti/2015/0408-ob-utverzhdenii-poriadka-i-uslovii-klassifikatsii-avtomobilnykh-V15U0003169
@@ -80838,7 +80838,7 @@ G15TD00295M	97392
 G15TEJ0101A	97393	local-aktobe	08-local-decisions/153-aktiubinskoi-oblasti/15300500-baiganinskogo-raiona/2015/1221-ob-utrate-sily-reshenie-akima-2015-goda-4-marta-no11-ob-ustanovl-G15TEJ0101A
 V1500012646	97394		
 U1600000164	97395		
-U1600000167	97396		
+U1600000167	97396	codes	05-presidential/2016/0111-ob-utverzhdenii-obshchikh-standartov-gosudarstvennogo-audita-i-f-U1600000167
 V15DA003661	97397	government	06-government/154-almatinskoi-oblasti/2015/1211-ob-utverzhdenii-polozheniia-gosudarstvennogo-uchrezhdeniia-otdel-V15DA003661
 U1600000169	97398		
 P1500001162	97399		
@@ -81230,7 +81230,7 @@ P1500001171	97784
 V15CL004668	97785	local-aktobe	08-local-decisions/153-aktiubinskoi-oblasti/15301300-khromtauskogo-raiona/2015/1221-ob-organizatsii-i-obespechenii-provedeniia-pripiski-k-prizyvnomu-V15CL004668
 P1500001172	97786		
 P1500001176	97787	government	06-government/103-pravitelstvo/2015/1231-ob-utverzhdenii-razmerov-fakticheskikh-zatrat-na-kopirovanie-ili-P1500001176
-P1500001181	97788		
+P1500001181	97788	government	06-government/103-pravitelstvo/2015/1231-ob-utverzhdenii-perechnia-otdelnykh-vidov-tovarov-rabot-uslug-za-P1500001181
 P1500001182	97789	government	06-government/103-pravitelstvo/2015/1231-ob-utverzhdenii-pravil-priniatiia-normativnykh-pravovykh-aktov-v-P1500001182
 P1500001183	97790	government	06-government/103-pravitelstvo/2015/1231-ob-utverzhdenii-tipovogo-polozheniia-ob-usloviiakh-oplaty-truda-P1500001183
 P1500001185	97791		
@@ -81491,7 +81491,7 @@ V15VL004343	98045	government	06-government/157-vostochno-kazakhstanskoi-oblasti/
 V1500012803	98046	ministerial	07-ministerial/103035000000-ministerstvo-po-investitsiiam-i-razvitiiu/2015/1230-ob-utverzhdenii-pravil-razmeshcheniia-informatsii-na-internet-po-V1500012803
 V1500012875	98047	ministerial	07-ministerial/108000000000-knb/2015/1026-ob-utverzhdenii-pravil-voenno-meditsinskogo-meditsinskogo-obespe-V1500012875
 V1500012931	98048	ministerial	07-ministerial/103033003000-komitet-po-statistike-ministerstva-natsionalnoi/2015/1225-ob-utverzhdenii-metodiki-po-formirovaniiu-pokazatelei-statistiki-V1500012931
-V1500012917	98049		
+V1500012917	98049	ministerial	07-ministerial/103002000000-minfin/2015/1224-ob-utverzhdenii-formy-svidetelstva-o-gosudarstvennoi-registratsi-V1500012917
 G16SC00021A	98050	government	06-government/165-severo-kazakhstanskoi-oblasti/2016/0121-o-priznanii-utrativshim-silu-postanovleniia-akimata-aiyrtauskogo-G16SC00021A
 V1500012424	98051		
 G16BS05512M	98052	local-akmola	08-local-decisions/152-akmolinskoi-oblasti/15202000-burabaiskogo-raiona/2016/0115-o-priznanii-utrativshim-silu-resheniia-burabaiskogo-raionnogo-ma-G16BS05512M
@@ -82668,7 +82668,7 @@ V1600013104	99222	ministerial	07-ministerial/108000000000-knb/2016/0113-ob-utver
 V16V0004412	99223	local-east-kazakhstan	08-local-decisions/157-vostochno-kazakhstanskoi-oblasti/15700000-vostochno-kazakhstanskoi-oblasti/2016/0210-ob-utverzhdenii-polozheniia-o-gosudarstvennom-uchrezhdenii-reviz-V16V0004412
 V16DR003717	99224		
 Z1500000409	99225	codes	20-international/2015/1118-o-ratifikatsii-soglasheniia-mezhdu-pravitelstvom-respubliki-kaza-Z1500000409
-P1600000076	99226		
+P1600000076	99226	government	06-government/103-pravitelstvo/2016/0218-ob-utverzhdenii-pravil-provedeniia-vnutrennego-gosudarstvennogo-P1600000076
 V1600013117	99227	ministerial	07-ministerial/108000000000-knb/2016/0113-ob-utverzhdenii-pravil-priema-na-obuchenie-v-voennye-spetsialnye-V1600013117
 V1600013137	99228	ministerial	07-ministerial/103006000000-ministerstvo-obrazovaniia-i-nauki/2016/0121-ob-utverzhdenii-kriterii-otsenki-znanii-obuchaiushchikhsia-sredn-V1600013137
 V1600013136	99229	ministerial	07-ministerial/108000000000-knb/2016/0113-ob-utverzhdenii-pravil-zameshcheniia-dolzhnostei-pedagogicheskik-V1600013136
@@ -86988,7 +86988,7 @@ G16PF00206M	103545
 V16MA003066	103546	local-mangystau	08-local-decisions/163-mangistauskoi-oblasti/16300200-goroda-aktau/2016/0517-ob-utverzhdenii-metodiki-otsenki-deiatelnosti-administrativnykh-V16MA003066
 G16ZA01242A	103547		
 P1600000355	103548	government	06-government/103-pravitelstvo/2016/0620-o-nekotorykh-voprosakh-ministerstva-energetiki-respubliki-kazakh-P1600000355
-P1600000356	103549		
+P1600000356	103549	government	06-government/103-pravitelstvo/2016/0620-ob-utverzhdenii-pravil-vvoza-na-territoriiu-respubliki-kazakhsta-P1600000356
 V1500013030	103550		
 G16ZL00053M	103551		
 P1600000353	103552		
@@ -88183,7 +88183,7 @@ V16S0003821	104765	government	06-government/165-severo-kazakhstanskoi-oblasti/20
 G16LA05282A	104766	government	06-government/161-kyzylordinskoi-oblasti/2016/0429-ob-utverzhdenii-polozheniia-kommunalnogo-gosudarstvennogo-uchrez-G16LA05282A
 P1600000419	104767		
 V16SM003807	104768		
-P1600000422	104769		
+P1600000422	104769	government	06-government/103-pravitelstvo/2016/0722-ob-utverzhdenii-pravil-vvoza-na-territoriiu-respubliki-kazakhsta-P1600000422
 U950002737_	104770	codes	01-const-laws/1995/1229-o-konstitutsionnom-sovete-respubliki-kazakhstan-U950002737_
 G16LA05295A	104771	government	06-government/161-kyzylordinskoi-oblasti/2016/0504-ob-utverzhdenii-polozheniia-kommunalnogo-gosudarstvennogo-uchrez-G16LA05295A
 V16B0005455	104772		
@@ -89528,7 +89528,7 @@ P1600000117	106110	government	06-government/103-pravitelstvo/2016/0226-ob-utverz
 V16KF003867	106111	government	06-government/160-karagandinskoi-oblasti/2016/0527-ob-utverzhdenii-perechnia-rabot-uslug-po-kotorym-organizatsiia-i-V16KF003867
 P1600000082	106112	government	06-government/103-pravitelstvo/2016/0218-ob-ustanovlenii-regionalnoi-kvoty-priema-oralmanov-i-pereselents-P1600000082
 P1600000149	106113	government	06-government/103-pravitelstvo/2016/0318-ob-utverzhdenii-perechnia-finansovykh-instrumentov-razreshennykh-P1600000149
-P1500001161	106114		
+P1500001161	106114	government	06-government/103-pravitelstvo/2015/1231-ob-utverzhdenii-perechnia-tovarov-rabot-uslug-predusmotrennykh-z-P1500001161
 P1100001475	106115	government	06-government/103-pravitelstvo/2011/1206-ob-utverzhdenii-naturalnykh-norm-avtomobilnykh-i-mekhanicheskikh-P1100001475
 V16D0003951	106116	government	06-government/154-almatinskoi-oblasti/2016/0810-ob-utverzhdenii-gosudarstvennogo-obrazovatelnogo-zakaza-na-podgo-V16D0003951
 P1100001474	106117	government	06-government/103-pravitelstvo/2011/1206-ob-utverzhdenii-perechnia-dokumentov-prilagaemykh-k-zaiavke-na-d-P1100001474
@@ -90417,7 +90417,7 @@ V16NG006659	106999	local-kostanay	08-local-decisions/162-kostanaiskoi-oblasti/16
 V16ABW01068	107000		
 G16DL00300A	107001		
 G16DL00303A	107002		
-P1600000802	107003		
+P1600000802	107003	government	06-government/103-pravitelstvo/2016/1215-ob-utverzhdenii-pravil-ustanovleniia-kvoty-na-privlechenie-inost-P1600000802
 V16ZA004580	107004	government	06-government/159-zapadno-kazakhstanskoi-oblasti/2016/0930-ob-ustanovlenii-kvoty-rabochikh-mest-dlia-invalidov-po-gorodu-ur-V16ZA004580
 V16LF5626AA	107005	local-kyzylorda	08-local-decisions/161-kyzylordinskoi-oblasti/16100600-zhalagashskogo-raiona/2016/0926-ob-opredelenii-mest-vypasa-zhivotnykh-V16LF5626AA
 V16PJ005260	107006		
@@ -90468,7 +90468,7 @@ V1600014349	107050
 V16KI003992	107051		
 P1600000601	107052	government	06-government/103-pravitelstvo/2016/1021-ob-opredelenii-iuvelirnykh-i-drugikh-izdelii-proizvedennykh-i-il-P1600000601
 V16KJ003990	107053		
-P1600000604	107054		
+P1600000604	107054	government	06-government/103-pravitelstvo/2016/1021-ob-utverzhdenii-perechnia-otdelnykh-vidov-deiatelnosti-i-primene-P1600000604
 P1600000607	107055	government	06-government/103-pravitelstvo/2016/1021-ob-utverzhdenii-pravil-funktsionirovaniia-sistemy-garantirovanii-P1600000607
 G16K003203A	107056		
 V16DR003980	107057	government	06-government/154-almatinskoi-oblasti/2016/0905-ob-utverzhdenii-gosudarstvennogo-obrazovatelnogo-zakaza-na-doshk-V16DR003980
@@ -92017,7 +92017,7 @@ V1600014596	108599	ministerial	07-ministerial/103033003000-komitet-po-statistike
 V16VP004772	108600		
 V16UB003948	108601	government	06-government/166-turkestanskoi-oblasti/2016/1215-ob-ustanovlenii-kvoty-rabochikh-mest-dlia-invalidov-V16UB003948
 V16BQ005653	108602		
-V1600014625	108603		
+V1600014625	108603	ministerial	07-ministerial/103037000000-ministerstvo-zdravookhraneniia-i-sotsialnogo-raz/2016/1128-ob-utverzhdenii-form-prednaznachennykh-dlia-sbora-administrativn-V1600014625
 V16MF003222	108604		
 V1600014622	108605		
 V16BQ005628	108606		
@@ -94720,7 +94720,7 @@ V17NL006997	111304	local-kostanay	08-local-decisions/162-kostanaiskoi-oblasti/16
 V17NK006990	111305		
 V1700014998	111306	ministerial	07-ministerial/joint/103002000000-103003000000-103008000000-and-5-more-0836c025/2017/0215-ob-utverzhdenii-pravil-priostanovleniia-raboty-setei-i-ili-sreds-V1700014998
 V17VN004958	111307		
-G17NT000153	111308		
+G17NT000153	111308	ministerial	07-ministerial/103033000000-economy/2017/0412-ob-utverzhdenii-polozheniia-o-komitete-po-regulirovaniiu-estestv-G17NT000153
 V17DO004156	111309	local-almaty-oblast	08-local-decisions/154-almatinskoi-oblasti/15401600-raimbekskogo-raiona/2017/0227-ob-utverzhdenii-metodiki-otsenki-deiatelnosti-administrativnykh-V17DO004156
 P1700000208	111310		
 P1700000207	111311		
@@ -95206,7 +95206,7 @@ P1700000237	111790
 V17VI004998	111791	government	06-government/157-vostochno-kazakhstanskoi-oblasti/2017/0327-ob-ustanovlenii-edinogo-tarifa-na-reguliarnye-avtomobilnye-perev-V17VI004998
 V17KH004237	111792		
 G16LD00109A	111793		
-P1700000238	111794		
+P1700000238	111794	government	06-government/103-pravitelstvo/2017/0502-ob-utverzhdenii-pravil-provedeniia-konkursa-po-opredeleniiu-oper-P1700000238
 V17KR004239	111795		
 V17VI004976	111796	government	06-government/157-vostochno-kazakhstanskoi-oblasti/2017/0330-ob-utverzhdenii-metodiki-otsenki-deiatelnosti-administrativnykh-V17VI004976
 V17BL005910	111797		
@@ -99122,7 +99122,7 @@ V17GB003564	115711	local-zhambyl	08-local-decisions/158-zhambylskoi-oblasti/1580
 V17MD003450	115712		
 V17VA005273	115713		
 V1700015962	115714		
-V1700015959	115715		
+V1700015959	115715	ministerial	07-ministerial/103035000000-ministerstvo-po-investitsiiam-i-razvitiiu/2017/1005-ob-utverzhdenii-formy-sertifikata-mezhdunarodnoi-skhemy-sertifik-V1700015959
 V17MA003446	115716		
 V1700015952	115717		
 V17BI006133	115718	government	06-government/152-akmolinskoi-oblasti/2017/1012-ob-utverzhdenii-gosudarstvennogo-obrazovatelnogo-zakaza-na-doshk-V17BI006133
@@ -102244,7 +102244,7 @@ V18DH004509	118833	government	06-government/154-almatinskoi-oblasti/2018/0108-ob
 V18TH004056	118834		
 V18UJ004449	118835	government	06-government/166-turkestanskoi-oblasti/2018/0118-ob-opredelenii-spetsialno-otvedennykh-mest-dlia-osushchestvlenii-V18UJ004449
 V18TH004055	118836		
-U1800000636	118837		
+U1800000636	118837	codes	05-presidential/2018/0215-ob-utverzhdenii-strategicheskogo-plana-razvitiia-respubliki-kaza-U1800000636
 V18TH004054	118838	local-atyrau	08-local-decisions/156-atyrauskoi-oblasti/15600300-kurmangazinskogo-raiona/2018/0126-ob-utverzhdenii-plana-po-upravleniiu-pastbishchami-i-ikh-ispolzo-V18TH004054
 V18TB004052	118839		
 V18CB032136	118840	government	06-government/153-aktiubinskoi-oblasti/2018/0124-ob-utverzhdenii-pravil-ispolzovaniia-beznadzornykh-zhivotnykh-po-V18CB032136
@@ -103460,7 +103460,7 @@ V18UD004491	120049
 V18UD004485	120050		
 V1800016656	120051		
 V18UD004490	120052		
-V1800016683	120053		
+V1800016683	120053	ministerial	07-ministerial/103035000000-ministerstvo-po-investitsiiam-i-razvitiiu/2018/0302-ob-utverzhdenii-perechnia-uchastkov-nedr-za-iskliucheniem-uchast-V1800016683
 V18VR005567	120054		
 V18VL005542	120055	government	06-government/157-vostochno-kazakhstanskoi-oblasti/2018/0226-ob-utverzhdenii-gosudarstvennogo-obrazovatelnogo-zakaza-na-doshk-V18VL005542
 V1800016639	120056	government	06-government/117-natsionalnyi-bank/2018/0226-ob-ustanovlenii-formy-i-soderzhaniia-kontrolnogo-cheka-apparatno-V1800016639
@@ -103858,7 +103858,7 @@ V18SK004642	120447
 P1800000176	120448		
 V18TC004099	120449		
 V18NQI07669	120450	local-kostanay	08-local-decisions/162-kostanaiskoi-oblasti/16201500-sarykolskogo-raiona/2018/0329-ob-ustanovlenii-ogranichitelnykh-meropriiatii-V18NQI07669
-P1800000177	120451		
+P1800000177	120451	government	06-government/103-pravitelstvo/2018/0409-ob-utverzhdenii-perechnia-mezhdunarodnykh-i-gosudarstvennykh-org-P1800000177
 V18GE003758	120452		
 V18L0006224	120453		
 V18GC003755	120454		
@@ -104018,7 +104018,7 @@ V1800016730	120607
 V18SN004646	120608	local-north-kazakhstan	08-local-decisions/165-severo-kazakhstanskoi-oblasti/16501000-raiona-imeni-shal-akyna/2018/0330-ob-utverzhdenii-metodiki-otsenki-deiatelnosti-administrativnykh-V18SN004646
 V18LI006241	120609		
 V18SN004657	120610	local-north-kazakhstan	08-local-decisions/165-severo-kazakhstanskoi-oblasti/16501000-raiona-imeni-shal-akyna/2018/0330-o-povyshenii-bazovykh-stavok-zemelnogo-naloga-i-stavok-edinogo-z-V18SN004657
-V18PK005945	120611		
+V18PK005945	120611	local-pavlodar	08-local-decisions/164-pavlodarskoi-oblasti/16401400-pavlodarskogo-raiona/2018/0327-ob-utverzhdenii-metodiki-otsenki-deiatelnosti-administrativnykh-V18PK005945
 V18VJ005601	120612	local-east-kazakhstan	08-local-decisions/157-vostochno-kazakhstanskoi-oblasti/15701100-zharminskogo-raiona/2018/0314-o-povyshenii-bazovykh-stavok-zemelnogo-naloga-i-edinogo-zemelnog-V18VJ005601
 V18CD000166	120613		
 V18SF004658	120614	local-north-kazakhstan	08-local-decisions/165-severo-kazakhstanskoi-oblasti/16500600-esilskogo-raiona/2018/0327-ob-utverzhdenii-metodiki-otsenki-deiatelnosti-administrativnykh-V18SF004658
@@ -104038,7 +104038,7 @@ V18CD000170	120627	government	06-government/153-aktiubinskoi-oblasti/2018/0329-o
 P1800000196	120628		
 V18UK004500	120629		
 V18T0004097	120630	government	06-government/156-atyrauskoi-oblasti/2018/0327-ob-utverzhdenii-metodiki-otsenki-deiatelnosti-administrativnykh-V18T0004097
-P1800000197	120631		
+P1800000197	120631	government	06-government/103-pravitelstvo/2018/0416-ob-utverzhdenii-perechnia-kosmicheskikh-obektov-i-oborudovaniia-P1800000197
 V18GB003770	120632	local-zhambyl	08-local-decisions/158-zhambylskoi-oblasti/15800300-baizakskogo-raiona/2018/0316-ob-utverzhdenii-metodiki-otsenki-deiatelnosti-administrativnykh-V18GB003770
 V18G0003773	120633	government	06-government/158-zhambylskoi-oblasti/2018/0319-ob-utverzhdenii-reglamenta-gosudarstvennoi-uslugi-aktualizatsiia-V18G0003773
 V18VD005598	120634	local-east-kazakhstan	08-local-decisions/157-vostochno-kazakhstanskoi-oblasti/15700500-g-ridder/2018/0327-ob-utverzhdenii-metodiki-otsenki-deiatelnosti-administrativnykh-V18VD005598
@@ -104852,7 +104852,7 @@ V18CJ000194	121441
 V1800016816	121442		
 V18KQN04741	121443	local-karaganda	08-local-decisions/160-karagandinskoi-oblasti/16001501-batykskogo-selskogo-okruga/2018/0409-o-pereimenovanii-ulits-v-sele-kiikti-shetskogo-raiona-V18KQN04741
 V18NEA07730	121444	local-kostanay	08-local-decisions/162-kostanaiskoi-oblasti/16200300-altynsarinskogo-raiona/2018/0410-ob-ustanovlenii-ogranichitelnykh-meropriiatii-v-sele-bolshaia-ch-V18NEA07730
-V1800016854	121445		
+V1800016854	121445	ministerial	07-ministerial/103010000000-dsm/2018/0416-ob-utverzhdenii-standarta-organizatsii-okazaniia-akushersko-gine-V1800016854
 V18NP007734	121446	local-kostanay	08-local-decisions/162-kostanaiskoi-oblasti/16201400-naurzumskogo-raiona/2018/0424-o-predostavlenii-v-2018-godu-mer-sotsialnoi-podderzhki-spetsiali-V18NP007734
 V18NK007731	121447	government	06-government/162-kostanaiskoi-oblasti/2018/0409-ob-utverzhdenii-metodiki-otsenki-deiatelnosti-administrativnykh-V18NK007731
 V1800016858	121448	government	06-government/117-natsionalnyi-bank/2018/0327-ob-utverzhdenii-pravil-osushchestvleniia-klassifikatsii-aktivov-V1800016858
@@ -105461,7 +105461,7 @@ V18NT007779	122050	local-kostanay	08-local-decisions/162-kostanaiskoi-oblasti/16
 V18C0005922	122051		
 V18ZD005207	122052	local-west-kazakhstan	08-local-decisions/159-zapadno-kazakhstanskoi-oblasti/15900400-bokeiordinskogo-raiona/2018/0517-ob-utverzhdenii-reglamenta-sobraniia-mestnogo-soobshchestva-sels-V18ZD005207
 V18C0005921	122053		
-V18CM000197	122054		
+V18CM000197	122054	government	06-government/153-aktiubinskoi-oblasti/2018/0514-ob-utverzhdenii-indeksov-naimenovanii-i-perechnia-avtomobilnykh-V18CM000197
 V18CF000156	122055	government	06-government/153-aktiubinskoi-oblasti/2018/0510-o-priznanii-utrativshim-silu-postanovlenie-akimata-kargalinskogo-V18CF000156
 V18CF000157	122056	government	06-government/153-aktiubinskoi-oblasti/2018/0510-ob-ustanovlenii-kvoty-rabochikh-mest-dlia-invalidov-v-kargalinsk-V18CF000157
 V18VN000166	122057	local-east-kazakhstan	08-local-decisions/157-vostochno-kazakhstanskoi-oblasti/15701600-kurchumskogo-raiona/2018/0515-ob-izbiratelnykh-uchastkakh-kurchumskogo-raiona-V18VN000166
@@ -106096,7 +106096,7 @@ V18BDA06655	122685	local-akmola	08-local-decisions/152-akmolinskoi-oblasti/15200
 V18L0006322	122686	government	06-government/161-kyzylordinskoi-oblasti/2018/0601-ob-utverzhdenii-reglamenta-gosudarstvennoi-uslugi-prokhozhdenie-V18L0006322
 V18MD003652	122687		
 V18M0003649	122688		
-V18CG000168	122689		
+V18CG000168	122689	government	06-government/153-aktiubinskoi-oblasti/2018/0521-ob-utverzhdenii-naimenovanii-indeksov-i-perechnia-avtomobilnykh-V18CG000168
 U1800000701	122690		
 V18TG004164	122691	local-atyrau	08-local-decisions/156-atyrauskoi-oblasti/15600600-makatskogo-raiona/2018/0522-ob-utverzhdenii-reglamenta-sobraniia-mestnogo-soobshchestva-pose-V18TG004164
 V18L0006339	122692	local-kyzylorda	08-local-decisions/161-kyzylordinskoi-oblasti/16100000-kyzylordinskoi-oblasti/2018/0601-o-predostavlenii-dopolnitelnogo-pooshchreniia-donoram-V18L0006339
@@ -106290,7 +106290,7 @@ V18CC000165	122879	local-aktobe	08-local-decisions/153-aktiubinskoi-oblasti/1530
 V18CC000166	122880	local-aktobe	08-local-decisions/153-aktiubinskoi-oblasti/15300400-alginskogo-raiona/2018/0606-ob-ustanovlenii-edinykh-stavok-fiksirovannogo-naloga-po-alginsko-V18CC000166
 V18CH000183	122881	local-aktobe	08-local-decisions/153-aktiubinskoi-oblasti/15300800-martukskogo-raiona/2018/0601-o-predostavlenii-sotsialnoi-pomoshchi-na-priobretenie-topliva-sp-V18CH000183
 V18CH000184	122882		
-V18CD000173	122883		
+V18CD000173	122883	government	06-government/153-aktiubinskoi-oblasti/2018/0521-ob-utverzhdenii-perechnia-naimenovanii-i-indeksov-avtomobilnykh-V18CD000173
 V18CK000133	122884		
 V18CL000176	122885		
 P1800000380	122886		
@@ -107016,7 +107016,7 @@ V18GK003898	123605	local-zhambyl	08-local-decisions/158-zhambylskoi-oblasti/1580
 V18CE000184	123606	government	06-government/153-aktiubinskoi-oblasti/2018/0611-ob-ustanovlenii-kvoty-rabochikh-mest-dlia-trudoustroistva-lits-o-V18CE000184
 V18CE000185	123607	government	06-government/153-aktiubinskoi-oblasti/2018/0611-ob-ustanovlenii-kvoty-rabochikh-mest-dlia-trudoustroistva-lits-s-V18CE000185
 V18CE000186	123608	government	06-government/153-aktiubinskoi-oblasti/2018/0611-ob-ustanovlenii-kvoty-rabochikh-mest-dlia-trudoustroistva-grazhd-V18CE000186
-V18CE000187	123609		
+V18CE000187	123609	government	06-government/153-aktiubinskoi-oblasti/2018/0611-ob-utverzhdenii-perechnia-naimenovanii-i-indeksov-avtomobilnykh-V18CE000187
 V18NN007950	123610		
 V18NN007952	123611		
 V18KF004867	123612	government	06-government/160-karagandinskoi-oblasti/2018/0626-ob-utverzhdenii-skhemy-pastbishcheoborotov-goroda-satpaev-V18KF004867
@@ -107945,7 +107945,7 @@ V1800017373	124534	ministerial	07-ministerial/103035000000-ministerstvo-po-inves
 V18KR004926	124535		
 V18KQ004931	124536		
 V18DN004817	124537		
-P1800000569	124538		
+P1800000569	124538	government	06-government/103-pravitelstvo/2018/0917-ob-utverzhdenii-perechnia-mestorozhdenii-gruppy-mestorozhdenii-c-P1800000569
 G18BNY00152	124539		
 V1800017352	124540		
 V1800017350	124541		
@@ -113965,7 +113965,7 @@ V1900018500	130554
 V1900018540	130555		
 V19UG004967	130556	government	06-government/166-turkestanskoi-oblasti/2019/0408-ob-ustanovlenii-kvoty-rabochikh-mest-dlia-invalidov-V19UG004967
 V1900018503	130557		
-V1900018482	130558		
+V1900018482	130558	ministerial	07-ministerial/103010000000-dsm/2019/0330-ob-utverzhdenii-pravil-okazaniia-meditsinskoi-pomoshchi-bolnym-t-V1900018482
 V1900018485	130559	ministerial	07-ministerial/103002000000-minfin/2019/0404-ob-utverzhdenii-naturalnykh-norm-obespecheniia-formennoi-odezhdy-V1900018485
 V19BF007131	130560		
 V19LD006763	130561	local-kyzylorda	08-local-decisions/161-kyzylordinskoi-oblasti/16100400-kazalinskogo-raiona/2019/0402-ob-utvrezhdenii-plana-po-upravleniiu-pastbishchami-i-ikh-ispolzo-V19LD006763
@@ -114756,7 +114756,7 @@ V19PA006352	131345
 V1900018628	131346		
 V19PB006355	131347		
 V1900018616	131348	ministerial	07-ministerial/joint/103012000000-103033000000/2019/0405-ob-utverzhdenii-kriteriev-otsenki-stepeni-riskov-i-proverochnykh-V1900018616
-V1900018647	131349		
+V1900018647	131349	ministerial	07-ministerial/103010000000-dsm/2019/0504-ob-utverzhdenii-standarta-organizatsii-okazaniia-gastroenterolog-V1900018647
 V19PB006354	131350		
 V19PJ006357	131351	government	06-government/164-pavlodarskoi-oblasti/2019/0508-ob-opredelenii-mest-dlia-razmeshcheniia-agitatsionnykh-pechatnyk-V19PJ006357
 V1900018655	131352		
@@ -117463,7 +117463,7 @@ V1900019243	134053	ministerial	07-ministerial/103002000000-minfin/2019/0805-ob-o
 V1900019224	134054		
 V19K0005427	134055	local-karaganda	08-local-decisions/160-karagandinskoi-oblasti/16000000-karagandinskoi-oblasti/2019/0808-o-predostavlenii-lekarstvennykh-sredstv-dopolnitelno-V19K0005427
 V1900019209	134056	ministerial	07-ministerial/141000000000-qrmkq/2019/0730-ob-utverzhdenii-instruktsii-po-soglasovaniiu-proizvodstva-vsekh-V1900019209
-G19NT000190	134057		
+G19NT000190	134057	ministerial	07-ministerial/103033000000-economy/2019/0729-ob-utverzhdenii-polozheniia-o-komitete-po-regulirovaniiu-estestv-G19NT000190
 V19NI008612	134058	government	06-government/162-kostanaiskoi-oblasti/2019/0802-ob-ustanovlenii-povyshennykh-na-dvadtsat-piat-protsentov-dolzhno-V19NI008612
 V19LI006874	134059		
 V19UG005163	134060	government	06-government/166-turkestanskoi-oblasti/2019/0808-ob-utverzhdenii-perechnia-naimenovanii-i-indeksov-avtomobilnykh-V19UG005163
@@ -122764,7 +122764,7 @@ V20UQ005396	139356
 V20UH005398	139357	local-turkestan	08-local-decisions/166-turkestanskoi-oblasti/16600600-ordabasinskogo-raiona/2020/0128-ob-utverzhdenii-plana-po-upravleniiu-pastbishchami-i-ikh-ispolzo-V20UH005398
 V2000019989	139358	government	06-government/135-agentstvo-respubliki-kazakhstan-po-regulirovanii/2020/0203-ob-utverzhdenii-pravil-naznacheniia-na-dolzhnost-i-prekrashcheni-V2000019989
 V20BB007667	139359	local-akmola	08-local-decisions/152-akmolinskoi-oblasti/15200300-g-stepnogorska/2020/0131-ob-obrazovanii-izbiratelnykh-uchastkov-V20BB007667
-P2000000033	139360		
+P2000000033	139360	government	06-government/103-pravitelstvo/2020/0204-ob-utverzhdenii-strategii-razvitiia-aktsionernogo-obshchestva-na-P2000000033
 P2000000040	139361		
 V2000019990	139362		
 V20NM008950	139363	local-kostanay	08-local-decisions/162-kostanaiskoi-oblasti/16201100-karasuskogo-raiona/2020/0205-ob-utverzhdenii-reglamenta-sobraniia-mestnogo-soobshchestva-V20NM008950
@@ -124167,7 +124167,7 @@ P2000000151	140759	government	06-government/103-pravitelstvo/2020/0327-ob-osnovn
 P2000000150	140760		
 P2000000148	140761	government	06-government/103-pravitelstvo/2020/0327-o-nekotorykh-voprosakh-transportnykh-sredstv-otechestvennogo-pro-P2000000148
 V20CH006916	140762	government	06-government/153-aktiubinskoi-oblasti/2020/0320-ob-ustanovlenii-kvoty-rabochikh-mest-dlia-invalidov-po-martuksko-V20CH006916
-P2000000147	140763		
+P2000000147	140763	government	06-government/103-pravitelstvo/2020/0327-ob-utverzhdenii-perechnia-mezhdunarodnykh-sportivnykh-sorevnovan-P2000000147
 V20LF007313	140764		
 P2000000153	140765	government	06-government/103-pravitelstvo/2020/0327-ob-utverzhdenii-pravil-vyplat-denezhnykh-pooshchrenii-chempionam-P2000000153
 P2000000142	140766	government	06-government/103-pravitelstvo/2020/0327-o-dividendakh-na-gosudarstvennye-pakety-aktsii-i-dokhodakh-na-go-P2000000142
@@ -124374,7 +124374,7 @@ V20LH007329	140966
 V20LE007328	140967		
 V20NS009074	140968		
 V20UMC05507	140969	local-turkestan	08-local-decisions/166-turkestanskoi-oblasti/16601100-tolebiiskogo-raiona/2020/0318-o-sniatii-ogranichitelnykh-meropriiatii-i-priznanii-utrativshim-V20UMC05507
-V20E0000092	140970		
+V20E0000092	140970	government	06-government/167-g-shymkent/2020/0401-ob-utverzhdenii-obemov-subsidii-na-razvitie-plemennogo-zhivotnov-V20E0000092
 V20E0000093	140971	government	06-government/167-g-shymkent/2020/0401-ob-utverzhdenii-perechnia-subsidiruemykh-vidov-udobrenii-i-normy-V20E0000093
 V20UD005536	140972	local-turkestan	08-local-decisions/166-turkestanskoi-oblasti/16601500-g-turkestana/2020/0327-ob-utverzhdenii-pravil-okazaniia-sotsialnoi-pomoshchi-ustanovlen-V20UD005536
 V20UB005539	140973	local-turkestan	08-local-decisions/166-turkestanskoi-oblasti/16601600-goroda-arys/2020/0313-o-predostavlenii-v-2020-godu-podemnogo-posobiia-i-biudzhetnogo-k-V20UB005539
@@ -125107,7 +125107,7 @@ V20CA007052	141699
 V20CI007036	141700		
 V20VQ006891	141701		
 V20CJ007037	141702		
-V2000020393	141703		
+V2000020393	141703	ministerial	07-ministerial/105002000000-sudebnaia-administratsiia-respubliki-kazakhstan/2020/0413-ob-utverzhdenii-pravil-okazaniia-gosudarstvennoi-uslugi-apostili-V2000020393
 V20MCC04194	141704	local-mangystau	08-local-decisions/163-mangistauskoi-oblasti/16300700-beineuskogo-raiona/2020/0415-ob-ustanovlenii-karantina-V20MCC04194
 V20GB004553	141705	local-zhambyl	08-local-decisions/158-zhambylskoi-oblasti/15800301-kostobinskogo-selskogo-okruga/2020/0319-o-pereimenovanii-ulitsy-zvezdnaia-sela-sarykemer-V20GB004553
 V20MCF04193	141706	local-mangystau	08-local-decisions/163-mangistauskoi-oblasti/16300700-beineuskogo-raiona/2020/0415-ob-ustanovlenii-karantina-V20MCF04193
@@ -125406,7 +125406,7 @@ V20BK007830	141998	local-akmola	08-local-decisions/152-akmolinskoi-oblasti/15201
 V20BR007831	141999		
 V20BM007832	142000		
 V2000020443	142001		
-V2000020442	142002		
+V2000020442	142002	ministerial	07-ministerial/103045000000-ministerstvo-tsifrovogo-razvitiia-innovatsii-i-a/2020/0420-ob-utverzhdenii-pravil-okazaniia-gosudarstvennoi-uslugi-vydacha-V2000020442
 V2000020445	142003		
 V2000020446	142004		
 V20LF007394	142005	local-kyzylorda	08-local-decisions/161-kyzylordinskoi-oblasti/16100600-zhalagashskogo-raiona/2020/0413-ob-utverzhdenii-pravil-okazaniia-sotsialnoi-pomoshchi-ustanovlen-V20LF007394
@@ -125504,7 +125504,7 @@ V20VP006934	142096
 V20VP006942	142097		
 V20S0006255	142098		
 V20VP006943	142099		
-V20V0006957	142100		
+V20V0006957	142100	government	06-government/157-vostochno-kazakhstanskoi-oblasti/2020/0415-ob-utverzhdenii-perechnia-subsidiruemykh-vidov-udobrenii-i-norm-V20V0006957
 V20VP006944	142101		
 V20VP006956	142102		
 V20VP006945	142103		
@@ -125626,7 +125626,7 @@ V20DQ005490	142218
 V2000020495	142219	ministerial	07-ministerial/103045000000-ministerstvo-tsifrovogo-razvitiia-innovatsii-i-a/2020/0424-ob-utverzhdenii-pravil-okazaniia-proaktivnykh-uslug-V2000020495
 V2000020496	142220		
 V2000020501	142221		
-V2000020497	142222		
+V2000020497	142222	ministerial	07-ministerial/103042000000-ministerstvo-industrii-i-infrastrukturnogo-razvi/2020/0424-ob-utverzhdenii-pravil-okazaniia-gosudarstvennoi-uslugi-postanov-V2000020497
 V2000020498	142223	ministerial	07-ministerial/103042000000-ministerstvo-industrii-i-infrastrukturnogo-razvi/2020/0424-ob-utverzhdenii-pravil-ischisleniia-sovokupnogo-dokhoda-semi-gra-V2000020498
 V2000020499	142224		
 V2000020502	142225		
@@ -130934,7 +130934,7 @@ P2000000666	147526
 P2000000667	147527		
 P2000000668	147528		
 V20VP007651	147529	government	06-government/157-vostochno-kazakhstanskoi-oblasti/2020/1001-ob-utverzhdenii-koeffitsientov-zonirovaniia-uchityvaiushchikh-me-V20VP007651
-P2000000672	147530		
+P2000000672	147530	government	06-government/103-pravitelstvo/2020/1016-ob-utverzhdenii-perechnia-garantirovannogo-obema-besplatnoi-medi-P2000000672
 V20VO007658	147531		
 P2000000673	147532		
 V20BR008079	147533		
@@ -136177,7 +136177,7 @@ V2100022172	152770
 V2100022173	152771		
 G21RR000062	152772		
 V21MF004458	152773	government	06-government/163-mangistauskoi-oblasti/2021/0209-ob-utverzhdenii-koeffitsientov-zonirovanii-uchityvaiushchikh-mes-V21MF004458
-P2100000047	152774		
+P2100000047	152774	government	06-government/103-pravitelstvo/2021/0209-ob-utverzhdenii-pravil-zakupa-uslug-po-khraneniiu-i-transportiro-P2100000047
 V2100022174	152775		
 V2100022175	152776		
 V2100022176	152777		
@@ -139717,7 +139717,7 @@ V2100022940	156310	ministerial	07-ministerial/103002000000-minfin/2021/0603-ob-o
 V2100022939	156311		
 V2100022938	156312		
 V2100022941	156313	ministerial	07-ministerial/103008000000-mod/2021/0601-ob-utverzhdenii-pravil-opredeleniia-stoimosti-issledovanii-konsa-V2100022941
-P2100000375	156314		
+P2100000375	156314	government	06-government/103-pravitelstvo/2021/0604-ob-utverzhdenii-pravil-organizatsii-i-provedeniia-zakupa-lekarst-P2100000375
 P2100000379	156315		
 P2100000378	156316		
 P2100000381	156317		
@@ -139742,7 +139742,7 @@ V21DL022959	156335
 V21PFL22912	156336	local-pavlodar	08-local-decisions/164-pavlodarskoi-oblasti/16400601-selskogo-okruga-maily/2021/0531-ob-ustanovlenii-ogranichitelnykh-meropriiatii-V21PFL22912
 V21DA022957	156337		
 P2100000389	156338		
-V2100022952	156339		
+V2100022952	156339	ministerial	07-ministerial/103012000000-moa/2021/0601-ob-utverzhdenii-pravil-okazaniia-gosudarstvennoi-uslugi-vydacha-V2100022952
 V2100022962	156340		
 U2100000583	156341		
 G21O0000264	156342	ministerial	07-ministerial/103007000000-emer/2021/0603-ob-utverzhdenii-metodiki-otsenki-deiatelnosti-administrativnykh-G21O0000264
@@ -139862,7 +139862,7 @@ V2100023048	156455
 V21M0023070	156456		
 V2100023049	156457		
 V2100023050	156458	ministerial	07-ministerial/103010000000-dsm/2021/0611-ob-utverzhdenii-perechnia-meditsinskikh-protivopokazanii-dlia-ra-V2100023050
-V2100023051	156459		
+V2100023051	156459	ministerial	07-ministerial/103033000000-economy/2021/0611-ob-utverzhdenii-pravil-okazaniia-gosudarstvennykh-uslug-v-sfere-V2100023051
 V2100023052	156460		
 V2100023053	156461		
 V2100023057	156462		
@@ -140088,7 +140088,7 @@ V2100022581	156681
 V21U0023249	156682		
 Z2100000057	156683	codes	03-laws/2021/0629-o-gosudarstvennoi-feldegerskoi-sviazi-Z2100000057
 G21K0000006	156684		
-P2100000457	156685		
+P2100000457	156685	government	06-government/103-pravitelstvo/2021/0701-ob-utverzhdenii-perechnia-otdelnykh-vidov-deiatelnosti-i-primene-P2100000457
 P2100000456	156686		
 V21SDC23231	156687	local-north-kazakhstan	08-local-decisions/165-severo-kazakhstanskoi-oblasti/16500400-akzharskogo-raiona/2021/0621-ob-ustanovlenii-ogranichitelnykh-meropriiatii-V21SDC23231
 V2100023232	156688		
@@ -143589,7 +143589,7 @@ V21NJ025168	160184
 V21PD025159	160185		
 G21KM01187M	160186		
 V2100025151	160187	ministerial	07-ministerial/103010000000-dsm/2021/1112-ob-utverzhdenii-sanitarnykh-pravil-sanitarno-epidemiologicheskie-V2100025151
-V2100025166	160188		
+V2100025166	160188	ministerial	07-ministerial/103010000000-dsm/2021/1112-ob-utverzhdenii-form-dokumentov-dlia-zakupa-i-priznanii-utrativs-V2100025166
 V2100025167	160189	ministerial	07-ministerial/103010000000-dsm/2021/1112-ob-utverzhdenii-standarta-organizatsii-okazaniia-onkologicheskoi-V2100025167
 V21DS025154	160190	local-almaty-oblast	08-local-decisions/154-almatinskoi-oblasti/15400800-uigurskogo-raiona/2021/1022-ob-opredelenii-poriadka-i-razmera-vozmeshcheniia-zatrat-na-obuch-V21DS025154
 V2100025156	160191		
@@ -151752,7 +151752,7 @@ G22VF13272M	168348
 G22VP01612M	168349		
 P220000006S	168350	codes	04-parliament-acts/2022/0526-o-primenenii-sudami-zakonodatelstva-pri-rassmotrenii-del-ob-ospa-P220000006S
 G22VF13270M	168351		
-P2200000349	168352		
+P2200000349	168352	government	06-government/103-pravitelstvo/2022/0601-ob-utverzhdenii-perechnia-organizatsii-zakupki-tovarov-rabot-i-u-P2200000349
 G22VF13274M	168353		
 G22VP00167M	168354		
 G22VF13271M	168355		
@@ -151867,7 +151867,7 @@ G22LC00259M	168463
 G22O0000196	168464	ministerial	07-ministerial/103007000000-emer/2022/0531-ob-utverzhdenii-norm-polozhennosti-formennoi-odezhdy-i-spetsialn-G22O0000196
 G22LC00258M	168465		
 P2200000361	168466		
-P2200000357	168467		
+P2200000357	168467	government	06-government/103-pravitelstvo/2022/0602-ob-utverzhdenii-polozheniia-o-ministerstve-oborony-respubliki-ka-P2200000357
 G22SF19233M	168468		
 G22DT31019M	168469		
 V2200028316	168470	ministerial	07-ministerial/103002000000-minfin/2022/0531-ob-opredelenii-uslovii-obema-i-tselevogo-naznacheniia-vypuska-go-V2200028316
@@ -152607,7 +152607,7 @@ G22T000163M	169203
 G22PM10629M	169204		
 G22PM10529M	169205		
 G22NA01155A	169206	government	06-government/162-kostanaiskoi-oblasti/2022/0607-ob-ustanovlenii-publichnogo-servituta-na-zemelnyi-uchastok-G22NA01155A
-P2200000409	169207		
+P2200000409	169207	government	06-government/103-pravitelstvo/2022/0620-ob-utverzhdenii-pravil-vkliucheniia-promyshlenno-innovatsionnykh-P2200000409
 P2200000425	169208		
 G22TH00212A	169209	government	06-government/156-atyrauskoi-oblasti/2022/0527-ob-utverzhdenii-polozheniia-gosudarstvennogo-uchrezhdeniia-otdel-G22TH00212A
 G22VR00105A	169210		
@@ -157322,7 +157322,7 @@ G22KMN0008B	173918	local-karaganda	08-local-decisions/160-karagandinskoi-oblasti
 P2200000926	173919		
 P2200000925	173920	government	06-government/103-pravitelstvo/2022/1118-ob-utverzhdenii-norm-finansirovaniia-nauchnykh-organizatsii-osus-P2200000925
 P2200000953	173921	government	06-government/103-pravitelstvo/2022/1125-ob-utverzhdenii-pravil-formirovaniia-vedeniia-i-soderzhaniia-nat-P2200000953
-P2200000935	173922		
+P2200000935	173922	government	06-government/103-pravitelstvo/2022/1122-ob-utverzhdenii-perechnei-natsionalnykh-institutov-razvitiia-nat-P2200000935
 V22LD030616	173923		
 P2200000930	173924	government	06-government/103-pravitelstvo/2022/1121-o-nekotorykh-voprosakh-tovarishchestva-s-ogranichennoi-otvetstve-P2200000930
 G22NM00177M	173925		
@@ -157777,7 +157777,7 @@ G22VN00530A	174373	government	06-government/157-vostochno-kazakhstanskoi-oblasti
 V22NE030788	174374	local-kostanay	08-local-decisions/162-kostanaiskoi-oblasti/16200300-altynsarinskogo-raiona/2022/1125-ob-utverzhdenii-tarifov-dlia-naseleniia-na-sbor-transportirovku-V22NE030788
 V2200030769	174375		
 G22VI00263M	174376		
-V2200030773	174377		
+V2200030773	174377	ministerial	07-ministerial/103033000000-economy/2022/1128-ob-utverzhdenii-proverochnogo-lista-v-oblasti-podderzhki-i-zashc-V2200030773
 G22VI00476A	174378	government	06-government/157-vostochno-kazakhstanskoi-oblasti/2022/1125-ob-ustanovlenii-kvoty-rabochikh-mest-dlia-trudoustroistva-grazhd-G22VI00476A
 V2200030737	174379		
 G22VQ00196M	174380		
@@ -159139,7 +159139,7 @@ G22TF00164M	175735
 G22LE00238M	175736		
 G22VF19368M	175737		
 G22FF00275M	175738		
-U2200000061	175739		
+U2200000061	175739	codes	05-presidential/2022/1219-ob-utverzhdenii-teksta-prisiagi-sotrudnikov-pravookhranitelnykh-U2200000061
 G22FE19375M	175740		
 G22FF02810M	175741		
 G22FE19376M	175742		
@@ -165683,7 +165683,7 @@ V2300032626	182279
 G23ME00323M	182280		
 V2300032627	182281		
 V2300032628	182282		
-U2300000238	182283		
+U2300000238	182283	codes	05-presidential/2023/0530-ob-utverzhdenii-polozheniia-o-koordinatsionnom-sovete-respubliki-U2300000238
 G23KS000117	182284	ministerial	07-ministerial/103034000000-ministerstvo-kultury-i-sporta/2023/0505-ob-utverzhdenii-polozheniia-gosudarstvennogo-uchrezhdeniia-komit-G23KS000117
 V2300032629	182285		
 G23NQ00106A	182286	government	06-government/162-kostanaiskoi-oblasti/2023/0526-ob-utverzhdenii-metodiki-otsenki-deiatelnosti-administrativnykh-G23NQ00106A
@@ -166510,7 +166510,7 @@ V23H0003120	183106	local-ulytau	08-local-decisions/169-oblasti-ulytau/16900000-o
 G23LF00314M	183107		
 G23LF00315M	183108		
 G23VM00334M	183109		
-P2300000487	183110		
+P2300000487	183110	government	06-government/103-pravitelstvo/2023/0620-ob-utverzhdenii-pravil-sokhraneniia-lgot-na-pensionnye-vyplaty-z-P2300000487
 G23PC00294M	183111	local-pavlodar	08-local-decisions/164-pavlodarskoi-oblasti/16401300-goroda-ekibastuz/2023/0620-ob-utverzhdenii-plana-po-upravleniiu-pastbishchami-i-ikh-ispolzo-G23PC00294M
 V23K0643509	183112	government	06-government/160-karagandinskoi-oblasti/2023/0620-o-kompensatsii-raskhodov-za-pitanie-vospitannikov-v-doshkolnykh-V23K0643509
 V23KG643609	183113		
@@ -167386,7 +167386,7 @@ P2300000592	183982
 G23NK00108A	183983		
 P2300000588	183984		
 G23G0000010	183985	government	06-government/158-zhambylskoi-oblasti/2023/0629-ob-utverzhdenii-metodiki-otsenki-deiatelnosti-administrativnykh-G23G0000010
-P2300000589	183986		
+P2300000589	183986	government	06-government/103-pravitelstvo/2023/0714-ob-utverzhdenii-kompleksnogo-plana-meropriiatii-po-protivodeistv-P2300000589
 P2300000585	183987		
 G23UF00183A	183988		
 G23B0000692	183989		
@@ -167606,7 +167606,7 @@ G23K0000014	184202
 V2300033128	184203	ministerial	07-ministerial/joint/103042000000-103046000000/2023/0711-ob-utverzhdenii-perechnia-izmerenii-otnosiashchikhsia-k-gosudars-V2300033128
 V2300033129	184204	ministerial	07-ministerial/103042000000-ministerstvo-industrii-i-infrastrukturnogo-razvi/2023/0720-ob-opredelenii-uslovii-i-mekhanizmov-finansirovaniia-vkliuchaia-V2300033129
 V2300033131	184205	ministerial	07-ministerial/103002000000-minfin/2023/0719-ob-utverzhdenii-pravil-priznaniia-otkhodov-obrazovavshikhsia-v-r-V2300033131
-V2300033132	184206		
+V2300033132	184206	ministerial	07-ministerial/103001000000-adilet/2023/0724-ob-utverzhdenii-pravil-stimulirovaniia-gosudarstvom-a-takzhe-per-V2300033132
 V2300033133	184207		
 V2300033134	184208		
 V2300033135	184209	ministerial	07-ministerial/103049000000-sci/2023/0719-ob-utverzhdenii-nomenklatury-vidov-organizatsii-vysshego-i-ili-p-V2300033135
@@ -167858,7 +167858,7 @@ G23UJC0143B	184454	local-turkestan	08-local-decisions/166-turkestanskoi-oblasti/
 V2300033190	184455	ministerial	07-ministerial/103001000000-adilet/2023/0728-ob-utverzhdenii-instruktsii-po-primeneniiu-minimalnykh-stavok-av-V2300033190
 G23SL00159A	184456		
 G23NG00051M	184457		
-V2300033192	184458		
+V2300033192	184458	ministerial	07-ministerial/103042000000-ministerstvo-industrii-i-infrastrukturnogo-razvi/2023/0728-ob-utverzhdenii-pravil-nachisleniia-i-vyplaty-premii-gosudarstva-V2300033192
 V23FA010518	184459		
 G23HA00537M	184460	local-ulytau	08-local-decisions/169-oblasti-ulytau/16900200-g-zhezkazgan/2023/0728-ob-utverzhdenii-metodiki-otsenki-deiatelnosti-administrativnykh-G23HA00537M
 G23VD00642A	184461	government	06-government/157-vostochno-kazakhstanskoi-oblasti/2023/0731-ob-utverzhdenii-perechnia-spetsialno-otvedennykh-mest-dlia-razme-G23VD00642A
@@ -168928,7 +168928,7 @@ G23FF00062M	185524
 P2300000733	185525	government	06-government/103-pravitelstvo/2023/0829-ob-utverzhdenii-pravil-ischisleniia-vyslugi-let-voennosluzhashch-P2300000733
 G23FF00063M	185526		
 G23FF00064M	185527		
-P2300000734	185528		
+P2300000734	185528	government	06-government/103-pravitelstvo/2023/0829-ob-utverzhdenii-pravil-naznacheniia-i-osushchestvleniia-pensionn-P2300000734
 G23FF00065M	185529		
 G23FF00066M	185530		
 G23LE00072M	185531		
@@ -169150,7 +169150,7 @@ G23BS00888M	185746
 G23ZJ00810M	185747		
 G23BS00889M	185748		
 G23ZJ00086M	185749		
-G17NT000095	185750		
+G17NT000095	185750	ministerial	07-ministerial/103033007000-komitet-po-regulirovaniiu-estestvennykh-monopoli/2017/0515-ob-utverzhdenii-polozhenii-territorialnykh-departamentov-komitet-G17NT000095
 V23Z0723707	185751		
 G23ZJ00812M	185752		
 V23ZE723307	185753		
@@ -170185,7 +170185,7 @@ G23SG00073M	186781
 V23P0739914	186782		
 G23SG00074M	186783		
 G23N000414A	186784		
-V2300033496	186785		
+V2300033496	186785	ministerial	07-ministerial/103053000000-mam/2023/0929-ob-utverzhdenii-pravil-vedeniia-reestra-zakonnykh-predstavitelei-V2300033496
 V2300033497	186786		
 G23N000413A	186787		
 V2300033498	186788		
@@ -185594,7 +185594,7 @@ V2400035320	202194	ministerial	07-ministerial/103053000000-mam/2024/1030-ob-utve
 V2400035321	202195		
 G24FD00202M	202196		
 P2400000902	202197		
-G24JVM00382	202198		
+G24JVM00382	202198	ministerial	07-ministerial/103036000000-energo/2024/1024-ob-utverzhdenii-polozheniia-o-nauchno-tekhnicheskom-sovete-minis-G24JVM00382
 V2400035323	202199		
 V24BH884903	202200		
 G24BF08282M	202201		
@@ -186877,7 +186877,7 @@ G24FI20383M	203477
 G24ZB00242M	203478	local-west-kazakhstan	08-local-decisions/159-zapadno-kazakhstanskoi-oblasti/15900300-akzhaikskogo-raiona/2024/1129-ob-utverzhdenii-reglamenta-sobraniia-mestnogo-soobshchestva-sels-G24ZB00242M
 G24CF00246M	203479		
 G24ZB00244M	203480	local-west-kazakhstan	08-local-decisions/159-zapadno-kazakhstanskoi-oblasti/15900300-akzhaikskogo-raiona/2024/1129-o-priznanii-utrativshim-silu-resheniia-akzhaikskogo-raionnogo-ma-G24ZB00244M
-P2400001019	203481		
+P2400001019	203481	government	06-government/103-pravitelstvo/2024/1129-ob-utverzhdenii-plana-meropriiatii-po-realizatsii-kontseptsii-po-P2400001019
 G24ZE00236M	203482		
 G24ZE02312M	203483		
 G24SF22344M	203484		
@@ -187617,7 +187617,7 @@ G24DJ35115M	204217
 G24B0001440	204218	ministerial	07-ministerial/103008000000-mod/2024/1210-ob-utverzhdenii-instruktsii-po-organizatsii-deiatelnosti-sluzhb-G24B0001440
 V24IE025919	204219		
 G24NZA00209	204220	ministerial	07-ministerial/136001000000-biuro-natsionalnoi-statistiki/2024/1212-ob-utverzhdenii-grafika-predstavleniia-respondentami-pervichnykh-G24NZA00209
-P2400001063	204221		
+P2400001063	204221	government	06-government/103-pravitelstvo/2024/1217-ob-utverzhdenii-pravil-indeksatsii-fiksirovannykh-tarifov-i-aukt-P2400001063
 G24IPM00801	204222		
 G24DH34159M	204223		
 G24GE00366M	204224	local-zhambyl	08-local-decisions/158-zhambylskoi-oblasti/15800600-kordaiskogo-raiona/2024/1212-o-predostavlenii-mer-sotsialnoi-podderzhki-spetsialistam-v-oblas-G24GE00366M
@@ -193785,7 +193785,7 @@ G25VU12140M	210387	local-east-kazakhstan	08-local-decisions/157-vostochno-kazakh
 G25KN000040	210388	ministerial	07-ministerial/108000000000-knb/2025/0430-ob-utverzhdenii-naturalnykh-norm-snabzheniia-goriuche-smazochnym-G25KN000040
 G25KN000034	210389	ministerial	07-ministerial/108000000000-knb/2025/0429-ob-utverzhdenii-naturalnykh-norm-ploshchadei-dlia-spetsificheski-G25KN000034
 G25LG00364M	210390		
-G25KN000037	210391		
+G25KN000037	210391	ministerial	07-ministerial/108000000000-knb/2025/0429-ob-utverzhdenii-naturalnykh-norm-obespecheniia-organov-natsional-G25KN000037
 G25LG00365M	210392		
 G25KN000039	210393	ministerial	07-ministerial/108000000000-knb/2025/0430-ob-utverzhdenii-naturalnykh-norm-snabzheniia-bespilotnymi-vozdus-G25KN000039
 V25T0527806	210394		
@@ -194239,7 +194239,7 @@ V25PJ767414	210842
 V25NR104851	210843		
 V2500036165	210844	ministerial	07-ministerial/103045000000-ministerstvo-tsifrovogo-razvitiia-innovatsii-i-a/2025/0528-ob-utverzhdenii-pravil-ispolzovaniia-i-prediavliaemykh-trebovani-V2500036165
 G25CF00333M	210845		
-V2500036166	210846		
+V2500036166	210846	ministerial	07-ministerial/103046000000-mti/2025/0528-ob-utverzhdenii-pravil-opredeleniia-stoimosti-issledovanii-i-kon-V2500036166
 V2500036167	210847		
 G25FL17171M	210848		
 V2500036168	210849		
@@ -194483,7 +194483,7 @@ G25I028173M	211086
 G25CI00395M	211087		
 G25KO34337M	211088		
 G25DG00230A	211090	government	06-government/154-almatinskoi-oblasti/2025/0521-ob-ustanovlenii-publichnogo-servituta-tovarishchestvu-s-ogranich-G25DG00230A
-U2500000898	211091		
+U2500000898	211091	codes	05-presidential/2025/0605-ob-utverzhdenii-pravil-prisvoeniia-ponizheniia-snizheniia-lishen-U2500000898
 G25CI00396M	211092		
 G25CI00397M	211093		
 G25CI00398M	211094		
@@ -196677,7 +196677,7 @@ G25GA00312M	213284
 G25GJ00422M	213285		
 G25NM00139A	213286		
 G25GG00382M	213287		
-V2500036615	213288		
+V2500036615	213288	ministerial	07-ministerial/183000000000-afm/2025/0812-ob-utverzhdenii-pravil-vyplaty-sredstv-fizicheskomu-litsu-vkliuc-V2500036615
 G25IPM00424	213289		
 G25GI00422M	213290		
 G25GI00412M	213291		
@@ -197607,7 +197607,7 @@ G25MD00167A	214215	government	06-government/163-mangistauskoi-oblasti/2025/0909-
 G25MD00166A	214216	government	06-government/163-mangistauskoi-oblasti/2025/0909-ob-ustanovlenii-publichnogo-servituta-G25MD00166A
 G25BS08352M	214217		
 G25FE28492M	214218	local-abai	08-local-decisions/168-oblasti-abai/16800600-aiagozskogo-raiona/2025/0912-o-priznanii-utrativshim-silu-resheniia-aiagozskogo-raionnogo-mas-G25FE28492M
-V2500036836	214219		
+V2500036836	214219	ministerial	07-ministerial/103048000000-edu/2025/0912-ob-utverzhdenii-pravil-opredeleniia-stoimosti-issledovanii-konsa-V2500036836
 G25MD00158A	214220	government	06-government/163-mangistauskoi-oblasti/2025/0902-ob-ustanovlenii-publichnogo-servituta-G25MD00158A
 G25DF00002B	214221	local-almaty-oblast	08-local-decisions/154-almatinskoi-oblasti/15401401-koktalskogo-selskogo-okruga/2025/0821-o-naimenovanii-novykh-ulits-v-bakanasskom-selskom-okruge-G25DF00002B
 G25DF00001B	214222	local-almaty-oblast	08-local-decisions/154-almatinskoi-oblasti/15401401-koktalskogo-selskogo-okruga/2025/0821-o-pereimenovanii-ulitsy-lesnaia-v-sele-ushzharma-bakanasskogo-se-G25DF00001B
@@ -198077,7 +198077,7 @@ G25VP00324M	214685
 V2500036929	214686		
 V2500036930	214687		
 G25VP00325M	214688		
-V2500036932	214689		
+V2500036932	214689	ministerial	07-ministerial/103007000000-emer/2025/0924-ob-utverzhdenii-pravil-i-perechnia-predstavleniia-materialov-obo-V2500036932
 G25VP00326M	214690		
 V2500036920	214691		
 G25VP00327M	214692		
@@ -200035,7 +200035,7 @@ P2500000936	216643	government	06-government/103-pravitelstvo/2025/1107-ob-utverz
 P2500000939	216644		
 P2500000854	216645		
 P2500000898	216646		
-P2500000857	216647		
+P2500000857	216647	government	06-government/103-pravitelstvo/2025/1014-ob-utverzhdenii-perechnia-mezhdunarodnykh-i-gosudarstvennykh-org-P2500000857
 P2500000906	216648	codes	20-international/2025/1028-ob-utverzhdenii-soglasheniia-o-podgotovke-kadrov-dlia-penitentsi-P2500000906
 P2500000897	216649		
 P2500000861	216650		
@@ -200415,7 +200415,7 @@ G25CD00319M	217023
 G25VV00312M	217024		
 G25IK000387	217025		
 G25CD00320M	217026		
-G25IY111462	217027		
+G25IY111462	217027	ministerial	07-ministerial/103004000000-mfa/2025/1023-ob-utverzhdenii-polozheniia-o-komitete-po-investitsiiam-minister-G25IY111462
 G25UK00389A	217028	government	06-government/166-turkestanskoi-oblasti/2025/1118-o-nekotorykh-voprosakh-po-ustanovleniiu-publichnogo-servituta-G25UK00389A
 G25NT000118	217029		
 G25AAZ3404M	217030	local-astana	08-local-decisions/151-goroda-astany/15100000-goroda-astany/2025/1112-ob-ustanovlenii-stavok-arendnoi-platy-za-ispolzovanie-pamiatniko-G25AAZ3404M
@@ -209760,7 +209760,7 @@ G26SB03624M	226369
 G26N000166A	226370		
 P2600000492	226371		
 G26BR08524M	226372		
-P2600000487	226373		
+P2600000487	226373	government	06-government/103-pravitelstvo/2026/0611-ob-utverzhdenii-pravil-zhilishchnogo-obespecheniia-sotrudnika-sp-P2600000487
 P2600000493	226374		
 P2600000380	226375		
 P2600000495	226376		
@@ -212622,7 +212622,7 @@ P2600000746	229234	government	06-government/103-pravitelstvo/2026/0820-ob-utverz
 G26SF00140A	229235	government	06-government/165-severo-kazakhstanskoi-oblasti/2026/0605-o-nekotorykh-voprosakh-pooshchreniia-grazhdan-uchastvuiushchikh-G26SF00140A
 U2600001401	229236		
 G26UI00266A	229237	government	06-government/166-turkestanskoi-oblasti/2026/0814-ob-utverzhdenii-pravil-predostavleniia-kommunalnykh-uslug-po-oty-G26UI00266A
-G26E038342M	229238		
+G26E038342M	229238	local-shymkent	08-local-decisions/167-g-shymkent/16700000-g-shymkent/2026/0814-ob-utverzhdenii-pravil-prisvoeniia-zvaniia-pochetnyi-grazhdanin-G26E038342M
 V26DK039665	229239		
 V26DK039664	229240		
 G26IG00272A	229241	government	06-government/170-oblasti-zhetisu/2026/0813-ob-ustanovlenii-razmera-platy-za-polzovanie-zhilishchem-iz-gosud-G26IG00272A
@@ -215119,7 +215119,7 @@ G26UO00352A	231733
 G26UO00348A	231734	government	06-government/166-turkestanskoi-oblasti/2026/1012-ob-ustanovlenii-tarifa-na-reguliarnye-sotsialno-znachimye-avtomo-G26UO00348A
 G26KN000126	231735		
 V2600040187	231736		
-V2600040189	231737		
+V2600040189	231737	ministerial	07-ministerial/103036000000-energo/2026/1013-ob-utverzhdenii-kvalifikatsionnykh-trebovanii-prediavliaemykh-k-V2600040189
 G26NQ00465M	231738	local-kostanay	08-local-decisions/162-kostanaiskoi-oblasti/16201500-sarykolskogo-raiona/2026/1012-o-korrektirovke-bazovykh-stavok-zemelnogo-naloga-v-sarykolskom-r-G26NQ00465M
 V2600040190	231739		
 V2600040191	231740		
@@ -215153,7 +215153,7 @@ G26T000219A	231767	government	06-government/156-atyrauskoi-oblasti/2026/1013-ob-
 G26NH00142A	231768	government	06-government/162-kostanaiskoi-oblasti/2026/1015-ob-ustanovlenii-publichnogo-servituta-chastnoi-kompanii-zhetysu-G26NH00142A
 G26IS000517	231769	ministerial	07-ministerial/103052000000-mps/2026/1016-ob-utverzhdenii-perechnia-prioritetnykh-vidov-deiatelnosti-v-raz-G26IS000517
 G26NP00328M	231770		
-G26KN000123	231771		
+G26KN000123	231771	ministerial	07-ministerial/joint/103003000000-108000000000/2026/1005-ob-utverzhdenii-pravil-obespecheniia-vzaimodeistviia-tsifrovykh-G26KN000123
 G26KA07003A	231772		
 G26BF85910M	231773		
 V26CB040175	231774	government	06-government/153-aktiubinskoi-oblasti/2026/1014-ob-utverzhdenii-pravil-organizatsii-i-provedeniia-meropriiatii-p-V26CB040175
@@ -215193,7 +215193,7 @@ P2600000924	231807
 P2600000925	231808		
 P2600000918	231809		
 V2600040200	231810		
-V2600040201	231811		
+V2600040201	231811	ministerial	07-ministerial/108000000000-knb/2026/1013-ob-utverzhdenii-instruktsii-o-poriadke-vydachi-organami-natsiona-V2600040201
 G26V000256A	231812		
 G26PE51356M	231813		
 G26PA00022B	231814		
@@ -215835,6 +215835,7 @@ G26KM00307A	232449	government	06-government/160-karagandinskoi-oblasti/2026/1116
 G26PL23711A	232450	government	06-government/164-pavlodarskoi-oblasti/2026/1116-ob-utverzhdenii-polozhenii-o-kommunalnykh-gosudarstvennykh-uchre-G26PL23711A
 G26PG01782A	232451	government	06-government/164-pavlodarskoi-oblasti/2026/1112-ob-utverzhdenii-polozheniia-kommunalnogo-gosudarstvennogo-uchrez-G26PG01782A
 G26PA25141A	232452		
+G26NT000128	232453		
 G26G0000454	232454		
 G26RR000171	232455		
 G26TI000305	232456	ministerial	07-ministerial/103046000000-mti/2026/1116-ob-utverzhdenii-pravil-raspredeleniia-tarifnykh-kvot-mezhdu-ucha-G26TI000305
@@ -215897,13 +215898,18 @@ G26U0000200	232512	government	06-government/joint/166000000001-166000000002/2026
 G26UE00066A	232513	government	06-government/166-turkestanskoi-oblasti/2026/1118-ob-utverzhdenii-tarifov-na-okazanie-spetsialnykh-sotsialnykh-usl-G26UE00066A
 V2600040450	232514		
 G26LA00051B	232515	local-kyzylorda	08-local-decisions/161-kyzylordinskoi-oblasti/16100200-g-kyzylordy/2026/1113-ob-obiavlenii-chrezvychainoi-situatsii-tekhnogennogo-kharaktera-G26LA00051B
+G26UC00736A	232517		
+G26HN000205	232518		
 U2600001555	232519		
 V2600040452	232520		
 G26NQ00178A	232521	government	06-government/162-kostanaiskoi-oblasti/2026/1112-ob-utverzhdenii-koeffitsientov-zonirovaniia-uchityvaiushchikh-me-G26NQ00178A
 G26NTH0013B	232522		
+G26TB00220A	232523	government	06-government/156-atyrauskoi-oblasti/2026/0717-ob-ustanovlenii-publichnogo-servituta-G26TB00220A
 G26NL00218A	232524	government	06-government/162-kostanaiskoi-oblasti/2026/1116-ob-ustanovlenii-publichnogo-servituta-aktsionernomu-obshchestvu-G26NL00218A
 G26ZA00034B	232525		
 G26KM00310A	232526	government	06-government/160-karagandinskoi-oblasti/2026/1119-ob-ustanovlenii-publichnogo-servituta-G26KM00310A
+G26TB00199A	232527	government	06-government/156-atyrauskoi-oblasti/2026/0702-o-predostavlenii-tovarishchestvu-s-ogranichennoi-otvetstvennosti-G26TB00199A
+G25TB00457A	232528	government	06-government/156-atyrauskoi-oblasti/2025/1031-o-predostavlenii-too-kompaniia-zhan-i-ks-zemelnogo-uchastka-na-p-G25TB00457A
 G26ZM00182A	232529	government	06-government/159-zapadno-kazakhstanskoi-oblasti/2026/1119-ob-utverzhdenii-koeffitsientov-zonirovaniia-uchityvaiushchikh-me-G26ZM00182A
 G26E0000742	232530		
 V2600040451	232531		
@@ -215911,6 +215917,8 @@ V2600040453	232532
 V2600040454	232533		
 V2600040455	232534		
 V2600040456	232535	government	06-government/135-agentstvo-respubliki-kazakhstan-po-regulirovanii/2026/1030-ob-utverzhdenii-kriteriev-opredeleniia-bolee-vygodnykh-dlia-emit-V2600040456
+G26BF08593M	232536		
+G26BQI0022B	232537	local-akmola	08-local-decisions/152-akmolinskoi-oblasti/15201800-tselinogradskogo-raiona/2026/1008-ob-obiavlenii-chrezvychainoi-situatsii-tekhnogennogo-kharaktera-G26BQI0022B
 V2600040457	232538		
 V2600040458	232539		
 G26UC00789A	232540	government	06-government/166-turkestanskoi-oblasti/2026/1028-ob-ustanovlenii-publichnogo-servituta-G26UC00789A
@@ -215918,14 +215926,17 @@ V26D0040449	232541
 G26C0000871	232542	ministerial	07-ministerial/joint/103003000000-103054000000/2026/1118-o-realizatsii-pilotnogo-proekta-po-vnedreniiu-onlain-formata-sda-G26C0000871
 G26C0000879	232543	ministerial	07-ministerial/103003000000-qriim/2026/1120-ob-utverzhdenii-kvalifikatsionnykh-trebovanii-k-dolzhnostiam-svi-G26C0000879
 G26F0000417	232544		
+G26R003468A	232545	government	06-government/155-g-almaty/2026/0729-ob-utverzhdenii-reglamenta-akimata-goroda-almaty-G26R003468A
 V2600040462	232546		
 G26R004708A	232547		
 P2600001031	232548		
 G26DG00392A	232549	government	06-government/154-almatinskoi-oblasti/2026/1106-ob-otmene-postanovleniia-akimata-zhambylskogo-raiona-ot-24-iiuni-G26DG00392A
 G26I000302A	232550		
 G26I000300A	232551		
+G26IE00220A	232552	government	06-government/170-oblasti-zhetisu/2026/1016-ob-utverzhdenii-reglamenta-akimata-eskeldinskogo-raiona-G26IE00220A
 G26I000303A	232553		
 G26I000304A	232554		
+G24R000171M	232555		
 G26NH00157A	232556	government	06-government/162-kostanaiskoi-oblasti/2026/1119-ob-utverzhdenii-polozheniia-o-zhilishchnoi-komissii-pri-akimate-G26NH00157A
 V2600040463	232557	ministerial	07-ministerial/103036000000-energo/2026/1118-ob-utverzhdenii-tipovykh-dogovorov-o-pokupke-uslugi-po-podderzha-V2600040463
 G26BI11290A	232558	government	06-government/152-akmolinskoi-oblasti/2026/1117-ob-ustanovlenii-publichnogo-servituta-tovarishchestvu-s-ogranich-G26BI11290A
@@ -215941,6 +215952,7 @@ G26GE00496A	232567	government	06-government/158-zhambylskoi-oblasti/2026/1124-ob
 G26NF00154A	232568	government	06-government/162-kostanaiskoi-oblasti/2026/1123-ob-ustanovlenii-publichnogo-servituta-tovarishchestvu-s-ogranich-G26NF00154A
 G26HP000323	232569		
 G26D0000144	232570		
+V2600040466	232571		
 V2600040467	232572		
 G26BI11296A	232573	government	06-government/152-akmolinskoi-oblasti/2026/1120-ob-ustanovlenii-publichnogo-servituta-tovarishchestvu-s-ogranich-G26BI11296A
 V2600040468	232574		
@@ -215948,6 +215960,7 @@ V2600040470	232575
 V2600040469	232576		
 G26SCJ0007B	232577	local-north-kazakhstan	08-local-decisions/165-severo-kazakhstanskoi-oblasti/16500301-karatalskogo-selskogo-okruga/2026/1123-ob-ustanovlenii-tovarishchestvu-s-ogranichennoi-otvetstvennostiu-G26SCJ0007B
 G26SCJ0008B	232578	local-north-kazakhstan	08-local-decisions/165-severo-kazakhstanskoi-oblasti/16500301-karatalskogo-selskogo-okruga/2026/1123-ob-ustanovlenii-tovarishchestvu-s-ogranichennoi-otvetstvennostiu-G26SCJ0008B
+V2600040473	232579		
 V2600040472	232580	ministerial	07-ministerial/103047000000-ecogeo/2026/1123-ob-utverzhdenii-pravil-klimaticheskogo-finansirovaniia-V2600040472
 V2600040474	232581	ministerial	07-ministerial/103036000000-energo/2026/1120-ob-utverzhdenii-pravil-podkliucheniia-obektov-sistem-gazosnabzhe-V2600040474
 V2600040475	232582		
@@ -215957,14 +215970,18 @@ G26PF29111A	232585
 G26L000242A	232586		
 G26L000241A	232587		
 P2600001040	232588	government	06-government/103-pravitelstvo/2026/1123-o-nekotorykh-voprosakh-ustanovleniia-iziatiia-iz-natsionalnogo-r-P2600001040
+G26IS000595	232589		
 P2600001042	232590		
 G26C0000885	232591		
 G26E0000789	232592		
 G26UF00304A	232593	government	06-government/166-turkestanskoi-oblasti/2026/1124-ob-utverzhdenii-tarifov-na-okazanie-spetsialnykh-sotsialnykh-usl-G26UF00304A
+G26RR000161	232594	ministerial	07-ministerial/103010000000-dsm/2026/1106-ob-utverzhdenii-perechnia-tekhnicheskikh-vspomogatelnykh-kompens-G26RR000161
 V2600040477	232595		
+V2600040478	232596	government	06-government/117-natsionalnyi-bank/2026/1123-ob-utverzhdenii-pravil-primeneniia-mer-nadzornogo-reagirovaniia-V2600040478
 G26B011478A	232597	government	06-government/152-akmolinskoi-oblasti/2026/1111-ob-utverzhdenii-gosudarstvennogo-tvorcheskogo-zakaza-na-finansir-G26B011478A
 G26BP04245A	232598		
 V2600040479	232599		
+G26O0000422	232600	ministerial	07-ministerial/103007000000-emer/2026/1124-ob-utverzhdenii-professionalnogo-standarta-grazhdanskaia-zashchi-G26O0000422
 G26UE00065A	232601		
 P2600001037-232602	232602		
 P2600001041	232603		
@@ -215980,6 +215997,43 @@ G26NI00112A	232612	government	06-government/162-kostanaiskoi-oblasti/2026/1123-o
 V26N0040486	232613		
 G26ZA00036B	232614		
 G26ABW1073A	232615		
+V2600040485	232616	ministerial	07-ministerial/103036000000-energo/2026/1124-ob-utverzhdenii-pravil-utverzhdeniia-godovogo-grafika-provedenii-V2600040485
 G26KM00306A	232617	government	06-government/160-karagandinskoi-oblasti/2026/1113-ob-utverzhdenii-tarifov-na-predostavlenie-spetsialnykh-sotsialny-G26KM00306A
+G26KQ09105A	232618	government	06-government/160-karagandinskoi-oblasti/2026/1125-ob-opredelenii-i-utverzhdenii-mest-razmeshcheniia-obektov-nestat-G26KQ09105A
+V2600040489	232621		
+V2600040490	232622		
 G26UP00797A	232624	government	06-government/166-turkestanskoi-oblasti/2026/1125-ob-utverzhdenii-tarifov-na-spetsialnye-sotsialnye-uslugi-v-kommu-G26UP00797A
 G26UP00798A	232627	government	06-government/166-turkestanskoi-oblasti/2026/1125-ob-utverzhdenii-tarifov-na-spetsialnye-sotsialnye-uslugi-v-kommu-G26UP00798A
+V2600040493	232630		
+G26FH00495A	232633	government	06-government/168-oblasti-abai/2026/1125-ob-utverzhdenii-gosudarstvennogo-sportivnogo-zakaza-na-finansiro-G26FH00495A
+G26FH00496A	232634	government	06-government/168-oblasti-abai/2026/1125-ob-utverzhdenii-gosudarstvennogo-tvorcheskogo-zakaza-na-finansir-G26FH00496A
+U2600001579	232635		
+G26S000317A	232636		
+G26NP00119A	232637		
+G26MG00210A	232638	government	06-government/163-mangistauskoi-oblasti/2026/1118-ob-utverzhdenii-koeffitsientov-zonirovaniia-uchityvaiushchikh-me-G26MG00210A
+G26B011508A	232639		
+G26B011483A	232640	government	06-government/152-akmolinskoi-oblasti/2026/1113-ob-opredelenii-granits-territorii-dlia-razmeshcheniia-kazino-zal-G26B011483A
+G26F000191A	232641	government	06-government/168-oblasti-abai/2026/1124-ob-opredelenii-granits-territorii-dlia-razmeshcheniia-kazino-i-z-G26F000191A
+G26U000205A	232642	government	06-government/166-turkestanskoi-oblasti/2026/1123-o-rezervirovanii-zemel-dlia-rasshireniia-osobo-okhraniaemykh-pri-G26U000205A
+G26U000204A	232643	government	06-government/166-turkestanskoi-oblasti/2026/1117-o-rezervirovanii-zemel-dlia-rasshireniia-territorii-kommunalnogo-G26U000204A
+G26DU00371A	232645	government	06-government/154-almatinskoi-oblasti/2026/1123-ob-utverzhdenii-pravil-predostavleniia-kommunalnykh-uslug-po-gor-G26DU00371A
+G26D000312A	232646		
+G26NO00134A	232651	government	06-government/162-kostanaiskoi-oblasti/2026/1126-ob-utverzhdenii-koeffitsientov-zonirovaniia-uchityvaiushchikh-me-G26NO00134A
+V2600040500	232655		
+V2600040503	232658		
+V2600040505	232660		
+G26N000331A	232663	government	06-government/162-kostanaiskoi-oblasti/2026/1130-ob-opredelenii-poriadka-i-uslovii-ustanovleniia-stimuliruiushchi-G26N000331A
+G26PH02571A	232665	government	06-government/164-pavlodarskoi-oblasti/2026/1130-ob-utverzhdenii-koeffitsientov-zonirovaniia-uchityvaiushchikh-me-G26PH02571A
+G26I000313A	232668	government	06-government/170-oblasti-zhetisu/2026/1127-o-perevode-otdelnykh-uchastkov-zemel-lesnogo-fonda-v-zemli-drugo-G26I000313A
+P2600001050	232669		
+G26RR000176	232674		
+V26NJ040522	232679		
+U2600001581	232682		
+V2600040515	232699	ministerial	07-ministerial/103003000000-qriim/2026/1127-ob-utverzhdenii-pravil-vedeniia-reestra-uchebnykh-organizatsii-p-V2600040515
+G26N000332A	232700	government	06-government/162-kostanaiskoi-oblasti/2026/1130-ob-opredelenii-perechnia-obektov-podlezhashchikh-renovatsii-zhil-G26N000332A
+P2600001061	232701		
+G26NT00282A	232703	government	06-government/162-kostanaiskoi-oblasti/2026/1130-ob-utverzhdenii-koeffitsientov-zonirovaniia-uchityvaiushchikh-me-G26NT00282A
+V2600040517	232705	ministerial	07-ministerial/131000000000-atom-energiyasy/2026/1130-ob-utverzhdenii-pravil-ucheta-i-kontrolia-radioaktivnykh-otkhodo-V2600040517
+G26V000298A	232707	government	06-government/157-vostochno-kazakhstanskoi-oblasti/2026/1127-ob-ustanovlenii-kvoty-rabochikh-mest-dlia-trudoustroistva-grazhd-G26V000298A
+G26Z000283A	232709	government	06-government/159-zapadno-kazakhstanskoi-oblasti/2026/1127-ob-ustanovlenii-kvoty-rabochikh-mest-po-zapadno-kazakhstanskoi-o-G26Z000283A
+G26V000304A	232710		
