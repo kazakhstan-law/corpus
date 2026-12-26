@@ -216580,6 +216580,7 @@ G26SK00052M	233262
 P2600001092	233263	government	06-government/103-pravitelstvo/2026/1208-o-realizatsii-zakona-respubliki-kazakhstan-o-respublikanskom-biu-P2600001092
 G26FI00231M	233264		
 G26SI00025M	233265		
+V2600040647	233266	ministerial	07-ministerial/131000000000-atom-energiyasy/2026/1215-ob-utverzhdenii-pravil-provedeniia-postoiannogo-gosudarstvennogo-V2600040647
 G26BS09215M	233267	local-akmola	08-local-decisions/152-akmolinskoi-oblasti/15202000-burabaiskogo-raiona/2026/1208-ob-utverzhdenii-reglamenta-burabaiskogo-raionnogo-maslikhata-G26BS09215M
 G26SI00026M	233268		
 G26UMM0048B	233269	local-turkestan	08-local-decisions/166-turkestanskoi-oblasti/16601101-selskogo-okruga-kazygurt/2026/1202-o-prisvoenii-naimenovaniia-ulitse-G26UMM0048B
@@ -216713,6 +216714,7 @@ G26CI00009M	233400
 G26CI00014M	233401		
 G26FB00027M	233403		
 G26N000343A	233405	government	06-government/162-kostanaiskoi-oblasti/2026/1210-ob-ustanovlenii-kvoty-rabochikh-mest-dlia-trudoustroistva-na-202-G26N000343A
+G26GC00032M	233406		
 G26FC00022M	233407		
 G26ZG00022M	233408		
 G26SN00031M	233409		
@@ -216809,6 +216811,7 @@ G26SF00028M	233512
 G26SF00211M	233513		
 G26Z000021M	233514	local-west-kazakhstan	08-local-decisions/159-zapadno-kazakhstanskoi-oblasti/15900000-zapadno-kazakhstanskoi-oblasti/2026/1209-ob-oblastnom-biudzhete-na-2027-2029-gody-G26Z000021M
 G26NE00008M	233515		
+V2600040648	233516		
 G26PD00122M	233519		
 G26PD00072M	233520		
 G26BG09213M	233521	local-akmola	08-local-decisions/152-akmolinskoi-oblasti/15200800-bulandynskogo-raiona/2026/1209-o-predostavlenii-spetsialistam-v-oblasti-zdravookhraneniia-obraz-G26BG09213M
@@ -216835,13 +216838,18 @@ G26KH06302A	233552	government	06-government/160-karagandinskoi-oblasti/2026/1215
 G26SF00214M	233553		
 G26CF00018M	233555		
 G26FE00234M	233556		
+G26KO12802A	233557	government	06-government/160-karagandinskoi-oblasti/2026/1217-ob-utverzhdenii-polozheniia-gosudarstvennogo-uchrezhdeniia-appar-G26KO12802A
 G26SF00212M	233558		
 G26CF00016M	233559		
+G26KJ11702A	233560		
 G26FE00227M	233561		
+G26KJ11701A	233562		
 G26PD00062M	233563		
 G26SF00221M	233564	local-north-kazakhstan	08-local-decisions/165-severo-kazakhstanskoi-oblasti/16500600-esilskogo-raiona/2026/1209-ob-utverzhdenii-pravil-okazaniia-sotsialnoi-pomoshchi-ustanovlen-G26SF00221M
 G26FE00230M	233565		
 G26FE00231M	233566		
+V2600040649	233567		
+G26KJ11703A	233568		
 G26CF00020M	233570		
 G26FE00232M	233571		
 G26CF00023M	233573		
@@ -216856,12 +216864,16 @@ G26PD00102M	233586
 G26FE00223M	233587		
 G26PD00112M	233588		
 G26PL25311A	233592		
+V2600040655	233593		
+V2600040657	233594		
 G26PJ00052M	233595		
+V2600040653	233601		
 G26NC00628A	233603		
 G26M000214M	233607	local-mangystau	08-local-decisions/163-mangistauskoi-oblasti/16300000-mangistauskoi-oblasti/2026/1209-ob-opredelenii-perechnia-sotsialno-znachimykh-soobshchenii-podle-G26M000214M
 G26NJ00009M	233610		
 G26TD00007M	233611		
 G26M000215M	233613	local-mangystau	08-local-decisions/163-mangistauskoi-oblasti/16300000-mangistauskoi-oblasti/2026/1209-ob-utverzhdenii-stavok-platy-za-polzovanie-vodnymi-resursami-pov-G26M000215M
+G26NP00008M	233620		
 G26M000217M	233623		
 G26SJ00022M	233627		
 G26UM00211M	233632		
@@ -216873,6 +216885,12 @@ G26M000211M	233639
 G26TG00007M	233640		
 G26I000028M	233641		
 G26R000005M	233647	local-almaty-city	08-local-decisions/155-g-almaty/15500000-g-almaty/2026/1209-o-biudzhete-goroda-almaty-na-2027-2029-gody-G26R000005M
+G26KN000157	233649		
+G26O0000468	233650		
+V2600040660	233655		
+V2600040663	233657		
+V2600040665	233659		
+V2600040668	233660		
 G26ZL00021M	233661		
 G26SF00219M	233662		
 G26SH00021M	233664		
@@ -216886,6 +216904,7 @@ G26TC00011M	233671
 G26VU00322M	233673		
 G26MD00029M	233674		
 G26VV00022M	233676		
+P2600001132	233680		
 G26MA00216M	233681		
 G26VQ00007M	233687		
 G26CL00009M	233691	local-aktobe	08-local-decisions/153-aktiubinskoi-oblasti/15301300-khromtauskogo-raiona/2026/1208-ob-utverzhdenii-khromtauskogo-raionnogo-biudzheta-na-2027-2029-g-G26CL00009M
@@ -216899,26 +216918,345 @@ G26R004783A	233703	government	06-government/155-g-almaty/2026/1217-o-razmeshchen
 G26DB00027M	233705		
 G26IJ00026M	233706		
 G26IC00027M	233708		
+G26IC00039M	233709		
 G26DB00028M	233710		
 G26DT00027M	233711	local-almaty-oblast	08-local-decisions/154-almatinskoi-oblasti/15402100-kegenskogo-raiona/2026/1215-reglament-kegenskogo-raionnogo-maslikhata-G26DT00027M
+G26DH01801B	233712	local-almaty-oblast	08-local-decisions/154-almatinskoi-oblasti/15401200-enbekshikazakhskogo-raiona/2026/1217-ob-obrazovanii-izbiratelnykh-uchastkov-dlia-provedeniia-golosova-G26DH01801B
 G26DO00004B	233713	local-almaty-oblast	08-local-decisions/154-almatinskoi-oblasti/15401600-raimbekskogo-raiona/2026/1217-ob-obrazovanii-izbiratelnykh-uchastkov-dlia-provedeniia-golosova-G26DO00004B
+G26PM00084M	233714	local-pavlodar	08-local-decisions/164-pavlodarskoi-oblasti/16401200-shcherbaktinskogo-raiona/2026/1218-o-shcherbaktinskom-raionnom-biudzhete-na-2027-2029-G26PM00084M
+G26BL00932M	233729		
+G26BL00934M	233730		
+G26IK000380	233732	ministerial	07-ministerial/103051000000-transport/2026/1215-ob-utverzhdenii-professionalnogo-standarta-logistika-optovogo-bi-G26IK000380
+G26BA12122A	233733	government	06-government/152-akmolinskoi-oblasti/2026/1217-ob-ustanovlenii-publichnogo-servituta-G26BA12122A
+G26BA12122A-233736	233736	government	06-government/152-akmolinskoi-oblasti/2026/1217-ob-ustanovlenii-publichnogo-servituta-G26BA12122A-233736
+G26JVM00507	233737	ministerial	07-ministerial/103036000000-energo/2026/1215-ob-utverzhdenii-predelnoi-tseny-optovoi-realizatsii-szhizhennogo-G26JVM00507
+G26VN00045M	233738		
+G26KI00439M	233743	local-karaganda	08-local-decisions/160-karagandinskoi-oblasti/16001100-abaiskogo-raiona/2026/1217-o-predostavlenii-v-2027-godu-mer-sotsialnoi-podderzhki-spetsiali-G26KI00439M
+G26KI00440M	233745	local-karaganda	08-local-decisions/160-karagandinskoi-oblasti/16001100-abaiskogo-raiona/2026/1217-ob-utverzhdenii-stavki-turistskogo-vznosa-dlia-inostrannykh-graz-G26KI00440M
+G26K009601A	233746		
+G26HC00015M	233752		
+G26GD00027M	233755		
+G26PI00063M	233768	local-pavlodar	08-local-decisions/164-pavlodarskoi-oblasti/16400900-raiona-akkuly/2026/1218-o-biudzhete-raiona-akkuly-na-2027-2029-gody-G26PI00063M
+G26PG00529M	233769		
+G26PF00099M	233770	local-pavlodar	08-local-decisions/164-pavlodarskoi-oblasti/16400600-zhelezinskogo-raiona/2026/1218-o-zhelezinskom-raionnom-biudzhete-na-2027-2029-gody-G26PF00099M
+G26PD00143M	233772	local-pavlodar	08-local-decisions/164-pavlodarskoi-oblasti/16400300-aktogaiskogo-raiona/2026/1217-ob-aktogaiskom-raionnom-biudzhete-na-2027-2029-gody-G26PD00143M
+G26PH00014M	233773		
+G26PH00024M	233775	local-pavlodar	08-local-decisions/164-pavlodarskoi-oblasti/16400800-raiona-terenkol/2026/1218-o-biudzhete-raiona-terenkol-na-2027-2029-gody-G26PH00024M
+G26PG00629M	233776	local-pavlodar	08-local-decisions/164-pavlodarskoi-oblasti/16400700-irtyshskogo-raiona/2026/1218-ob-irtyshskom-raionnom-biudzhete-na-2027-2029-gody-G26PG00629M
+G26SL00031M	233780	local-north-kazakhstan	08-local-decisions/165-severo-kazakhstanskoi-oblasti/16501200-timiriazevskogo-raiona/2026/1218-ob-utverzhdenii-raionnogo-biudzheta-timiriazevskogo-raiona-na-20-G26SL00031M
+G26SL00315M	233783	local-north-kazakhstan	08-local-decisions/165-severo-kazakhstanskoi-oblasti/16501200-timiriazevskogo-raiona/2026/1218-o-predostavlenii-v-2027-godu-podemnogo-posobiia-i-sotsialnoi-pod-G26SL00315M
+G26NK00016M	233784		
+G26GC00033M	233789		
+G26VP00029M	233790		
+G26VD00032M	233793		
+G26IS000646	233801	ministerial	07-ministerial/103052000000-mps/2026/1217-ob-utverzhdenii-professionalnykh-standartov-v-sfere-geologii-min-G26IS000646
+G26IS000649	233803		
+V2600040669	233805		
+V2600040670	233806		
+V2600040671	233808		
+V2600040674	233809		
+G26FI00335M	233830		
+G26FD00221M	233832		
+G26FD00220M	233834		
+G26FD00219M	233836		
+G26FD00217M	233838		
+G26FD00218M	233841		
+G26FD00216M	233842		
+G26KQ00218M	233843		
+G26NZ000009	233853		
+G26KN000158	233854	ministerial	07-ministerial/108000000000-knb/2026/1218-ob-utverzhdenii-pravil-ucheta-voennosluzhashchikh-organov-natsio-G26KN000158
+P2600001141	233856		
+G26VN00048M	233858		
+G26DK00011B	233859		
+G26IA00215M	233864		
+G26KO12901A	233871	government	06-government/160-karagandinskoi-oblasti/2026/1218-ob-utverzhdenii-polozheniia-gosudarstvennogo-uchrezhdeniia-appar-G26KO12901A
+G26BJC0007B	233872	local-akmola	08-local-decisions/152-akmolinskoi-oblasti/15201000-raiona-birzhan-sal/2026/1218-ob-opredelenii-perechnia-prioritetnykh-napravlenii-raskhodov-biu-G26BJC0007B
+V2600040675	233873		
+V2600040677	233875		
+G26BGL0009B	233876	local-akmola	08-local-decisions/152-akmolinskoi-oblasti/15200801-nikolskogo-selskogo-okruga/2026/1218-ob-ustanovlenii-prava-ogranichennogo-tselevogo-polzovaniia-publi-G26BGL0009B
+G26BJI0007B	233877	local-akmola	08-local-decisions/152-akmolinskoi-oblasti/15201000-raiona-birzhan-sal/2026/1218-ob-opredelenii-perechnia-prioritetnykh-napravlenii-raskhodov-biu-G26BJI0007B
+G26BP04263A	233878	government	06-government/152-akmolinskoi-oblasti/2026/1218-ob-utverzhdenii-tarifov-na-okazanie-spetsialnykh-sotsialnykh-usl-G26BP04263A
+G26BK00922M	233880		
+G26BK00923M	233882		
+G26TG00009M	233884		
+G26CE00009M	233889		
+G26PM00095M	233890	local-pavlodar	08-local-decisions/164-pavlodarskoi-oblasti/16401200-shcherbaktinskogo-raiona/2026/1221-o-biudzhete-selskikh-okrugov-shcherbaktinskogo-raiona-na-2027-20-G26PM00095M
+G26PK00211M	233891		
+G26PK00212M	233892		
+G26PK00215M	233894		
+G26PK00213M	233895		
+G26PK00214M	233896		
+G26PC00153M	233899	local-pavlodar	08-local-decisions/164-pavlodarskoi-oblasti/16401300-goroda-ekibastuz/2026/1218-ob-ekibastuzskom-gorodskom-biudzhete-na-2027-2029-gody-G26PC00153M
+G26PK00216M	233900	local-pavlodar	08-local-decisions/164-pavlodarskoi-oblasti/16401400-pavlodarskogo-raiona/2026/1218-o-pavlodarskom-raionnom-biudzhete-na-2027-2029-gody-G26PK00216M
+G26PL00093M	233902	local-pavlodar	08-local-decisions/164-pavlodarskoi-oblasti/16401100-uspenskogo-raiona/2026/1218-ob-uspenskom-raionnom-biudzhete-na-2027-2029-gody-G26PL00093M
+G26CE00013M	233905		
+G26KC00035M	233906		
+G26GE00042M	233907	local-zhambyl	08-local-decisions/158-zhambylskoi-oblasti/15800600-kordaiskogo-raiona/2026/1217-o-raionnom-biudzhete-na-2027-2029-gody-G26GE00042M
+G26HC00136A	233908	government	06-government/169-oblasti-ulytau/2026/1221-ob-utverzhdenii-pravil-organizatsii-i-provedeniia-meropriiatii-p-G26HC00136A
+G26HB00024M	233911	local-ulytau	08-local-decisions/169-oblasti-ulytau/16900300-g-satpaeva/2026/1218-ob-ustanovlenii-stimuliruiushchikh-nadbavok-k-dolzhnostnym-oklad-G26HB00024M
+G26BGC0004B	233914	local-akmola	08-local-decisions/152-akmolinskoi-oblasti/15200800-bulandynskogo-raiona/2026/1217-ob-ustanovlenii-publichnogo-servituta-na-zemelnyi-uchastok-v-sel-G26BGC0004B
+G26SJ00325A	233915		
+G26DJ00005B	233917	local-almaty-oblast	08-local-decisions/154-almatinskoi-oblasti/15401700-iliiskogo-raiona/2026/1221-ob-obrazovanii-izbiratelnykh-uchastkov-dlia-provedeniia-golosova-G26DJ00005B
+G26VN00059M	233918		
+G26VN00411M	233919	local-east-kazakhstan	08-local-decisions/157-vostochno-kazakhstanskoi-oblasti/15701600-kurchumskogo-raiona/2026/1218-ob-utverzhdenii-pravil-prisvoeniia-zvaniia-pochetnyi-grazhdanin-G26VN00411M
+G26VA03927A	233921	government	06-government/157-vostochno-kazakhstanskoi-oblasti/2026/1218-ob-ustanovlenii-edinogo-tarifa-na-reguliarnye-avtomobilnye-perev-G26VA03927A
+G26SM00235A	233925		
+U2600001608	233926		
+G26SB00027M	233931		
+G26GC00042M	233932	local-zhambyl	08-local-decisions/158-zhambylskoi-oblasti/15800400-zhambylskogo-raiona/2026/1218-o-raionnom-biudzhete-na-2027-2029-gody-G26GC00042M
+G26SB00028M	233934		
+G26SB00025M	233935		
+G26SB00023M	233938		
+G26SB00024M	233939		
+G26SB00026M	233940		
+G26GE00052M	233944	local-zhambyl	08-local-decisions/158-zhambylskoi-oblasti/15800600-kordaiskogo-raiona/2026/1221-o-biudzhete-selskikh-okrugov-kordaiskogo-raiona-na-2027-2029-god-G26GE00052M
+G26SG00033M	233945		
+G26SG00311M	233946		
+G26SG00032M	233948		
+G26NB01029A	233950	government	06-government/162-kostanaiskoi-oblasti/2026/1221-ob-utverzhdenii-tarifov-na-okazanie-spetsialnykh-sotsialnykh-usl-G26NB01029A
+G26SG00314M	233951		
+G26SG00312M	233952		
+G26VU00438M	233953		
+G26VU00439M	233955		
+G26SG00310M	233956		
+G26FH00336M	233957		
 G26VU00437M	233958		
+G26BGI0002B	233960	local-akmola	08-local-decisions/152-akmolinskoi-oblasti/15200800-bulandynskogo-raiona/2026/1218-ob-ustanovlenii-publichnogo-servituta-na-zemelnyi-uchastok-v-sel-G26BGI0002B
+G26FB00312M	233961	local-abai	08-local-decisions/168-oblasti-abai/16800300-g-kurchatov/2026/1218-o-biudzhete-goroda-kurchatov-na-2027-2029-gody-G26FB00312M
+G26BGI0001B	233962	local-akmola	08-local-decisions/152-akmolinskoi-oblasti/15200800-bulandynskogo-raiona/2026/1218-ob-ustanovlenii-publichnogo-servituta-na-zemelnyi-uchastok-v-sel-G26BGI0001B
+G26SG00034M	233963		
+G26BGI0004B	233964	local-akmola	08-local-decisions/152-akmolinskoi-oblasti/15200800-bulandynskogo-raiona/2026/1218-ob-ustanovlenii-publichnogo-servituta-na-zemelnyi-uchastok-v-sel-G26BGI0004B
+G26VU00436M	233965		
+G26BGI0003B	233966	local-akmola	08-local-decisions/152-akmolinskoi-oblasti/15200800-bulandynskogo-raiona/2026/1218-ob-ustanovlenii-publichnogo-servituta-na-zemelnyi-uchastok-v-sel-G26BGI0003B
+G26VI00024M	233968		
+G26SG00038M	233969		
+G26KN00020M	233970	local-karaganda	08-local-decisions/160-karagandinskoi-oblasti/16001200-nurinskogo-raiona/2026/1218-o-raionnom-biudzhete-na-2027-2029-gody-G26KN00020M
+G26ZD00021M	233971		
+G26VA00034M	233972		
+G26FC00034M	233973		
+G26BI92226M	233974		
 G26VS00055M	233976		
+G26FC00033M	233977		
+G26FC00038M	233979		
+G26VM00210M	233980	local-east-kazakhstan	08-local-decisions/157-vostochno-kazakhstanskoi-oblasti/15701400-katon-karagaiskogo-raiona/2026/1218-ob-utverzhdenii-stavki-turistskogo-vznosa-dlia-inostrantsev-na-2-G26VM00210M
+G26FC00310M	233981		
+G26VM00213M	233982	local-east-kazakhstan	08-local-decisions/157-vostochno-kazakhstanskoi-oblasti/15701400-katon-karagaiskogo-raiona/2026/1218-ob-utverzhdenii-pravil-prisvoeniia-zvaniia-pochetnyi-grazhdanin-G26VM00213M
+G26FC00036M	233983		
+G26FC00039M	233984		
+G26VM00212M	233985	local-east-kazakhstan	08-local-decisions/157-vostochno-kazakhstanskoi-oblasti/15701400-katon-karagaiskogo-raiona/2026/1218-ob-utverzhdenii-reglamenta-maslikhata-katon-karagaiskogo-raiona-G26VM00212M
+G26FC00035M	233986		
+G26VI00029M	233987	local-east-kazakhstan	08-local-decisions/157-vostochno-kazakhstanskoi-oblasti/15701000-glubokovskogo-raiona/2026/1218-ob-utverzhdenii-pravil-prisvoeniia-zvaniia-pochetnyi-grazhdanin-G26VI00029M
+G26FC00037M	233989		
+G26VT00034M	233991		
+G26FC00032M	233992		
+G26VM00211M	233993		
+G26FK00321M	233994		
+G26FK00319M	233995	local-abai	08-local-decisions/168-oblasti-abai/16801200-raiona-makanshy/2026/1218-o-biudzhete-raiona-makanshy-na-2027-2029-gody-G26FK00319M
+G26VS00042M	234006	local-east-kazakhstan	08-local-decisions/157-vostochno-kazakhstanskoi-oblasti/15702000-shemonaikhinskogo-raiona/2026/1217-o-biudzhete-shemonaikhinskogo-raiona-na-2027-2029-gody-G26VS00042M
+V2600040678	234021		
+V2600040679	234022		
+G26BI92326M	234023	local-akmola	08-local-decisions/152-akmolinskoi-oblasti/15201100-ereimentauskogo-raiona/2026/1221-o-predostavlenii-podemnogo-posobiia-i-sotsialnoi-podderzhki-dlia-G26BI92326M
+V2600040681	234024		
+G26KN000160	234027	ministerial	07-ministerial/108000000000-knb/2026/1221-ob-utverzhdenii-pravil-obespecheniia-goriuche-smazochnymi-materi-G26KN000160
+G26BA12123A	234029	government	06-government/152-akmolinskoi-oblasti/2026/1221-ob-ustanovlenii-publichnogo-servituta-G26BA12123A
+G26BM00943M	234030		
+G26BM00942M	234031	local-akmola	08-local-decisions/152-akmolinskoi-oblasti/15201300-zhaksynskogo-raiona/2026/1221-o-predostavlenii-spetsialistam-v-oblasti-zdravookhraneniia-obraz-G26BM00942M
+G26BM00944M	234032		
+V2600040682	234033		
+G26KO00316M	234034	local-karaganda	08-local-decisions/160-karagandinskoi-oblasti/16001800-osakarovskogo-raiona/2026/1218-o-raionnom-biudzhete-na-2027-2029-gody-G26KO00316M
+V2600040683	234035	ministerial	07-ministerial/103012000000-moa/2026/1218-ob-utverzhdenii-pravil-prisvoeniia-pochetnykh-zvanii-nagrudnykh-V2600040683
+V2600040684	234036	ministerial	07-ministerial/103012000000-moa/2026/1218-ob-utverzhdenii-pravil-provedeniia-agrokhimicheskogo-obsledovani-V2600040684
+G26SG00039M	234037		
+G26KQ00216M	234038	local-karaganda	08-local-decisions/160-karagandinskoi-oblasti/16001500-shetskogo-raiona/2026/1218-o-predostavlenii-podemnogo-posobiia-i-sotsialnoi-podderzhki-dlia-G26KQ00216M
+G26KG00026M	234039	local-karaganda	08-local-decisions/160-karagandinskoi-oblasti/16000300-g-sarani/2026/1217-ob-utverzhdenii-koeffitsienta-roskoshi-obektov-nalogooblozheniia-G26KG00026M
 G26KO13103A	234040	government	06-government/160-karagandinskoi-oblasti/2026/1222-ob-utverzhdenii-polozheniia-gosudarstvennogo-uchrezhdeniia-appar-G26KO13103A
+V2600040685	234041		
+G26KO12905A	234042	government	06-government/160-karagandinskoi-oblasti/2026/1218-ob-utverzhdenii-polozheniia-gosudarstvennogo-uchrezhdeniia-appar-G26KO12905A
+V2600040686	234043		
+V2600040687	234044		
+G26KN00032M	234045	local-karaganda	08-local-decisions/160-karagandinskoi-oblasti/16001200-nurinskogo-raiona/2026/1221-o-biudzhete-sel-poselkov-i-selskikh-okrugov-na-2027-2029-gody-G26KN00032M
+G26KN00033M	234046	local-karaganda	08-local-decisions/160-karagandinskoi-oblasti/16001200-nurinskogo-raiona/2026/1221-o-predostavlenii-v-2027-godu-mer-sotsialnoi-podderzhki-v-vide-po-G26KN00033M
+G26SG00035M	234050		
+G26KI07803A	234051	local-karaganda	08-local-decisions/160-karagandinskoi-oblasti/16001100-abaiskogo-raiona/2026/1218-ob-utverzhdenii-polozhenii-apparatov-akimov-goroda-abai-poselkov-G26KI07803A
+G26KA00005B	234052	local-karaganda	08-local-decisions/160-karagandinskoi-oblasti/16000200-g-karagandy/2026/1221-ob-obiavlenii-chrezvychainoi-situatsii-tekhnogennogo-kharaktera-G26KA00005B
+G26HB00025M	234053	local-ulytau	08-local-decisions/169-oblasti-ulytau/16900300-g-satpaeva/2026/1218-ob-utverzhdenii-reglamenta-satpaevskogo-gorodskogo-maslikhata-G26HB00025M
+G26MC00317M	234054		
 G26KO13102A	234055	government	06-government/160-karagandinskoi-oblasti/2026/1222-ob-utverzhdenii-polozheniia-gosudarstvennogo-uchrezhdeniia-appar-G26KO13102A
 G26KO13104A	234056	government	06-government/160-karagandinskoi-oblasti/2026/1222-ob-utverzhdenii-polozheniia-gosudarstvennogo-uchrezhdeniia-appar-G26KO13104A
 G26KO13105A	234057	government	06-government/160-karagandinskoi-oblasti/2026/1222-ob-utverzhdenii-polozheniia-gosudarstvennogo-uchrezhdeniia-appar-G26KO13105A
+G26SG00037M	234058		
 G26KM00346A	234059		
+G26SG00036M	234060		
+V26H0040693	234061		
+U2600001611	234062		
+V26CE040662	234064		
+G26PHF0001B	234065	local-pavlodar	08-local-decisions/164-pavlodarskoi-oblasti/16400800-raiona-terenkol/2026/1218-ob-ustanovlenii-publichnogo-servituta-na-territorii-sela-kalinov-G26PHF0001B
+G26TE00003M	234067		
+G26ZH00021M	234070	local-west-kazakhstan	08-local-decisions/159-zapadno-kazakhstanskoi-oblasti/15900900-kaztalovskogo-raiona/2026/1217-o-raionnom-biudzhete-na-2027-2029-gody-G26ZH00021M
+Z2600000022	234072		
+Z2600000023	234073	codes	20-international/2026/1219-o-ratifikatsii-soglasheniia-o-transgranichnom-dopuske-k-razmeshc-Z2600000023
+G26NK00020M	234075		
+V26CA040667	234077		
+G26PA00184M	234079	local-pavlodar	08-local-decisions/164-pavlodarskoi-oblasti/16400200-goroda-pavlodar/2026/1222-o-biudzhete-poselka-selskogo-okruga-i-nekotorykh-sel-goroda-pavl-G26PA00184M
+G26PA00194M	234080	local-pavlodar	08-local-decisions/164-pavlodarskoi-oblasti/16400200-goroda-pavlodar/2026/1222-o-predostavlenii-podemnykh-posobii-i-sotsialnoi-podderzhki-spets-G26PA00194M
+G26PD00194M	234083	local-pavlodar	08-local-decisions/164-pavlodarskoi-oblasti/16400300-aktogaiskogo-raiona/2026/1222-o-biudzhete-selskogo-okruga-akzhol-na-2027-2029-gody-G26PD00194M
+G26PD00204M	234084	local-pavlodar	08-local-decisions/164-pavlodarskoi-oblasti/16400300-aktogaiskogo-raiona/2026/1222-o-biudzhete-karaobinskogo-selskogo-okruga-na-2027-2029-gody-G26PD00204M
+G26FH00337M	234086	local-abai	08-local-decisions/168-oblasti-abai/16800900-zharminskogo-raiona/2026/1218-o-biudzhete-zharminskogo-raiona-na-2027-2029-gody-G26FH00337M
+G26FE00338M	234088		
+G26PD00224M	234089	local-pavlodar	08-local-decisions/164-pavlodarskoi-oblasti/16400300-aktogaiskogo-raiona/2026/1222-o-biudzhete-zholboldinskogo-selskogo-okruga-2027-2029-gody-G26PD00224M
+G26PD00214M	234090	local-pavlodar	08-local-decisions/164-pavlodarskoi-oblasti/16400300-aktogaiskogo-raiona/2026/1222-o-biudzhete-zhalaulinskogo-selskogo-okruga-2027-2029-gody-G26PD00214M
+G26NK00024M	234104		
+G26NK00022M	234107		
+V2600040688	234109		
+V2600040689	234110	ministerial	07-ministerial/103016000000-enbek/2026/1217-ob-utverzhdenii-tipovogo-polozheniia-o-proizvodstvennom-sovete-p-V2600040689
+G26TI000337	234112		
+G26NK00019M	234113		
+G26BR02227A	234116	government	06-government/152-akmolinskoi-oblasti/2026/1221-ob-utverzhdenii-tarifa-na-okazanie-spetsialnykh-sotsialnykh-uslu-G26BR02227A
+G26KI00437M	234118	local-karaganda	08-local-decisions/160-karagandinskoi-oblasti/16001100-abaiskogo-raiona/2026/1217-o-raionnom-biudzhete-na-2027-2029-gody-G26KI00437M
+G26NK00021M	234119		
 G26KO13101A	234121		
+G26NK00025M	234129		
+G26NK00026M	234131		
+G26NK00023M	234148		
+G26VK00021M	234153		
+G26VK00033M	234155		
+G26VK00032M	234158		
+G26VK00031M	234160		
+V2600040690	234161	ministerial	07-ministerial/103047000000-ecogeo/2026/1221-ob-utverzhdenii-pravil-likvidatsii-stikhiinykh-svalok-V2600040690
+V2600040691	234162		
+V2600040692	234163		
+G26VK00035M	234164		
+G26KN000161	234165		
+G26VK00412M	234167	local-east-kazakhstan	08-local-decisions/157-vostochno-kazakhstanskoi-oblasti/15701200-zaisanskogo-raiona/2026/1222-o-predostavlenii-mer-sotsialnoi-podderzhki-spetsialistam-v-oblas-G26VK00412M
+G26VK00034M	234168		
+G26VK00036M	234170		
 P2600001153	234171		
+G26VA00317M	234172	local-east-kazakhstan	08-local-decisions/157-vostochno-kazakhstanskoi-oblasti/15700200-g-ust-kamenogorska/2026/1218-ob-utverzhdenii-stavki-turistskogo-vznosa-dlia-inostrannykh-graz-G26VA00317M
+G26VT00032M	234173	local-east-kazakhstan	08-local-decisions/157-vostochno-kazakhstanskoi-oblasti/15702100-raiona-samar/2026/1221-o-biudzhetakh-selskikh-okrugov-raiona-samar-na-2027-2029-gody-G26VT00032M
 G26VS00057M	234174	local-east-kazakhstan	08-local-decisions/157-vostochno-kazakhstanskoi-oblasti/15702000-shemonaikhinskogo-raiona/2026/1222-o-predostavlenii-mer-sotsialnoi-podderzhki-spetsialistam-v-oblas-G26VS00057M
+G26BR02229A	234182	government	06-government/152-akmolinskoi-oblasti/2026/1222-ob-ustanovlenii-razmera-platy-za-polzovanie-zhilishchem-iz-gosud-G26BR02229A
+G26HD11901A	234183	government	06-government/169-oblasti-ulytau/2026/1222-ob-utverzhdenii-tarifov-na-predostavlenie-spetsialnykh-sotsialny-G26HD11901A
+G26H000032M	234184		
+G26H000030M	234187	local-ulytau	08-local-decisions/169-oblasti-ulytau/16900000-oblasti-ulytau/2026/1218-ob-ustanovlenii-stavok-arendnoi-platy-za-ispolzovanie-pamiatniko-G26H000030M
+G26KC00514A	234188	government	06-government/160-karagandinskoi-oblasti/2026/1222-o-rasshirenii-perechnia-obektov-i-punktov-naznacheniia-dlia-pred-G26KC00514A
+G26KI00549M	234189	local-karaganda	08-local-decisions/160-karagandinskoi-oblasti/16001100-abaiskogo-raiona/2026/1218-o-biudzhetakh-goroda-raionnogo-znacheniia-sel-poselkov-selskikh-G26KI00549M
+G26H000031M	234190		
+G26KM00424M	234191	local-karaganda	08-local-decisions/160-karagandinskoi-oblasti/16001300-karkaralinskogo-raiona/2026/1218-o-raionnom-biudzhete-na-2027-2029-gody-G26KM00424M
+G26KK00019M	234192	local-karaganda	08-local-decisions/160-karagandinskoi-oblasti/16001700-bukhar-zhyrauskogo-raiona/2026/1218-o-raionnom-biudzhete-na-2027-2029-gody-G26KK00019M
+G26VK00022M	234194	local-east-kazakhstan	08-local-decisions/157-vostochno-kazakhstanskoi-oblasti/15701200-zaisanskogo-raiona/2026/1218-o-biudzhete-zaisanskogo-raiona-na-2027-2029-gody-G26VK00022M
+G26CE00020M	234204		
+G26NK00156A	234210		
+G26CE00019M	234212		
+G26NM00241A	234215	government	06-government/162-kostanaiskoi-oblasti/2026/1221-ob-utverzhdenii-tarifa-na-okazanie-spetsialnykh-sotsialnykh-uslu-G26NM00241A
+G26CE00021M	234217		
+G26O0000487	234219		
+G26VD00033M	234222	local-east-kazakhstan	08-local-decisions/157-vostochno-kazakhstanskoi-oblasti/15700500-g-ridder/2026/1218-o-biudzhete-goroda-riddera-na-2027-2029-gody-G26VD00033M
+G26NM00242A	234225		
+G26NP00127A	234230		
+G26PC00204M	234232		
+G26ZK00032M	234235	local-west-kazakhstan	08-local-decisions/159-zapadno-kazakhstanskoi-oblasti/15901200-taskalinskogo-raiona/2026/1217-ob-opredelenii-razmerov-predostavleniia-mer-sotsialnoi-podderzhk-G26ZK00032M
+G26ZI00031M	234236		
+G26ZF00021M	234238		
+G26CK00015M	234241		
+G26BI12336A	234243	government	06-government/152-akmolinskoi-oblasti/2026/1222-ob-ustanovlenii-publichnogo-servituta-tovarishchestvu-s-ogranich-G26BI12336A
+G26KR00318M	234244	local-karaganda	08-local-decisions/160-karagandinskoi-oblasti/16000900-g-priozersk/2026/1218-o-gorodskom-biudzhete-na-2027-2029-gody-G26KR00318M
+G26MF00313M	234245		
+G26KC00515A	234246	government	06-government/160-karagandinskoi-oblasti/2026/1222-ob-utverzhenii-tarifov-na-okazanie-spetsialnykh-sotsialnykh-uslu-G26KC00515A
+G26KH00223M	234247	local-karaganda	08-local-decisions/160-karagandinskoi-oblasti/16000400-g-shakhtinsk/2026/1218-o-biudzhete-goroda-shakhtinska-na-2027-2029-gody-G26KH00223M
+G26KH00233M	234248	local-karaganda	08-local-decisions/160-karagandinskoi-oblasti/16000400-g-shakhtinsk/2026/1218-o-biudzhete-poselkov-dolinka-novodolinskii-shakhan-goroda-shakht-G26KH00233M
 G26BC12285A	234250	government	06-government/152-akmolinskoi-oblasti/2026/1223-ob-ustanovlenii-publichnogo-servituta-G26BC12285A
+V26ZC040672	234251		
+G26H000029M	234252	local-ulytau	08-local-decisions/169-oblasti-ulytau/16900000-oblasti-ulytau/2026/1218-ob-utverzhdenii-polozheniia-o-nagrazhdenii-pochetnoi-gramotoi-ob-G26H000029M
+G26MF00314M	234253		
+G26BI12335A	234254	government	06-government/152-akmolinskoi-oblasti/2026/1222-ob-ustanovlenii-publichnogo-servituta-tovarishchestvu-s-ogranich-G26BI12335A
+G26BI12334A	234255	government	06-government/152-akmolinskoi-oblasti/2026/1222-ob-ustanovlenii-publichnogo-servituta-tovarishchestvu-s-ogranich-G26BI12334A
+G26BS00932M	234259		
+G26BN00417M	234260	local-akmola	08-local-decisions/152-akmolinskoi-oblasti/15201500-zerendinskogo-raiona/2026/1223-o-predostavlenii-spetsialistam-v-oblasti-zdravookhraneniia-obraz-G26BN00417M
+G26FL00328M	234261	local-abai	08-local-decisions/168-oblasti-abai/16801300-raiona-zhanasemei/2026/1218-o-biudzhete-raiona-zhanasemei-na-2027-2029-gody-G26FL00328M
+G26FG00042M	234262	local-abai	08-local-decisions/168-oblasti-abai/16800800-borodulikhinskogo-raiona/2026/1218-o-raionnom-biudzhete-na-2027-2029-gody-G26FG00042M
+G26ZJ00023M	234266	local-west-kazakhstan	08-local-decisions/159-zapadno-kazakhstanskoi-oblasti/15901100-syrymskogo-raiona/2026/1217-o-raionnom-biudzhete-na-2027-2029-gody-G26ZJ00023M
+G26SC00931M	234267	local-north-kazakhstan	08-local-decisions/165-severo-kazakhstanskoi-oblasti/16500300-aiyrtauskogo-raiona/2026/1218-ob-utverzhdenii-biudzheta-aiyrtauskogo-raiona-na-2027-2029-gody-G26SC00931M
+G26ZJ00022M	234268		
 G26NL00015M	234270		
+G26SL00033M	234271	local-north-kazakhstan	08-local-decisions/165-severo-kazakhstanskoi-oblasti/16501200-timiriazevskogo-raiona/2026/1222-ob-utverzhdenii-biudzheta-aksuatskogo-selskogo-okruga-timiriazev-G26SL00033M
 G26SL00032M	234272	local-north-kazakhstan	08-local-decisions/165-severo-kazakhstanskoi-oblasti/16501200-timiriazevskogo-raiona/2026/1222-ob-utverzhdenii-biudzheta-akzhanskogo-selskogo-okruga-timiriazev-G26SL00032M
+G26CM00026M	234274		
 G26BP004270	234275		
+G26SL00036M	234276	local-north-kazakhstan	08-local-decisions/165-severo-kazakhstanskoi-oblasti/16501200-timiriazevskogo-raiona/2026/1222-ob-utverzhdenii-biudzheta-dmitrievskogo-selskogo-okruga-timiriaz-G26SL00036M
 G26KO00423M	234277		
 G26SL00037M	234278	local-north-kazakhstan	08-local-decisions/165-severo-kazakhstanskoi-oblasti/16501200-timiriazevskogo-raiona/2026/1222-ob-utverzhdenii-biudzheta-dokuchaevskogo-selskogo-okruga-timiria-G26SL00037M
+V2600040694	234280	ministerial	07-ministerial/103012000000-moa/2026/1222-ob-utverzhdenii-pravil-vyplaty-subsidii-na-udeshevlenie-stoimost-V2600040694
+G26CM00025M	234281		
+G26SL00035M	234282	local-north-kazakhstan	08-local-decisions/165-severo-kazakhstanskoi-oblasti/16501200-timiriazevskogo-raiona/2026/1222-ob-utverzhdenii-biudzheta-dzerzhinskogo-selskogo-okruga-timiriaz-G26SL00035M
+G26SC00935M	234283	local-north-kazakhstan	08-local-decisions/165-severo-kazakhstanskoi-oblasti/16500300-aiyrtauskogo-raiona/2026/1218-ob-utverzhdenii-reglamenta-aiyrtauskogo-raionnogo-maslikhata-sev-G26SC00935M
+G26SL00038M	234284	local-north-kazakhstan	08-local-decisions/165-severo-kazakhstanskoi-oblasti/16501200-timiriazevskogo-raiona/2026/1222-ob-utverzhdenii-biudzheta-internatsionalnogo-selskogo-okruga-tim-G26SL00038M
+G26SL00039M	234287	local-north-kazakhstan	08-local-decisions/165-severo-kazakhstanskoi-oblasti/16501200-timiriazevskogo-raiona/2026/1222-ob-utverzhdenii-biudzheta-komsomolskogo-selskogo-okruga-timiriaz-G26SL00039M
 G26SL00311M	234289	local-north-kazakhstan	08-local-decisions/165-severo-kazakhstanskoi-oblasti/16501200-timiriazevskogo-raiona/2026/1222-ob-utverzhdenii-biudzheta-michurinskogo-selskogo-okruga-timiriaz-G26SL00311M
+G26SL00310M	234290	local-north-kazakhstan	08-local-decisions/165-severo-kazakhstanskoi-oblasti/16501200-timiriazevskogo-raiona/2026/1222-ob-utverzhdenii-biudzheta-kurtaiskogo-selskogo-okruga-timiriazev-G26SL00310M
+G26KA00022M	234291	local-karaganda	08-local-decisions/160-karagandinskoi-oblasti/16000200-g-karagandy/2026/1218-ob-utverzhdenii-reglamenta-karagandinskogo-gorodskogo-maslikhata-G26KA00022M
 G26SL00314M	234292	local-north-kazakhstan	08-local-decisions/165-severo-kazakhstanskoi-oblasti/16501200-timiriazevskogo-raiona/2026/1222-ob-utverzhdenii-biudzheta-khmelnitskogo-selskogo-okruga-timiriaz-G26SL00314M
+G26ZM00021M	234293	local-west-kazakhstan	08-local-decisions/159-zapadno-kazakhstanskoi-oblasti/15901400-chingirlauskogo-raiona/2026/1217-o-raionnom-biudzhete-na-2027-2029-gody-G26ZM00021M
+G26SL00312M	234294	local-north-kazakhstan	08-local-decisions/165-severo-kazakhstanskoi-oblasti/16501200-timiriazevskogo-raiona/2026/1222-ob-utverzhdenii-biudzheta-moskvoretskogo-selskogo-okruga-timiria-G26SL00312M
 G26KH06402A	234295	government	06-government/160-karagandinskoi-oblasti/2026/1223-ob-utverzhdenii-tarifov-na-predostavlenie-spetsialnykh-sotsialny-G26KH06402A
+G26SL00313M	234296	local-north-kazakhstan	08-local-decisions/165-severo-kazakhstanskoi-oblasti/16501200-timiriazevskogo-raiona/2026/1222-ob-utverzhdenii-biudzheta-timiriazevskogo-selskogo-okruga-timiri-G26SL00313M
+G26TH00021M	234297		
+G26ZE00212A	234298	government	06-government/159-zapadno-kazakhstanskoi-oblasti/2026/1221-ob-utverzhdenii-tarifov-na-okazanie-spetsialnykh-sotsialnykh-usl-G26ZE00212A
+G26VP00022M	234299		
 G26BP00033M	234300	local-akmola	08-local-decisions/152-akmolinskoi-oblasti/15201700-sandyktauskogo-raiona/2026/1224-o-predostavlenii-spetsialistam-v-oblasti-zdravookhraneniia-obraz-G26BP00033M
+G26VP00023M	234303		
+G26KJ00036M	234304	local-karaganda	08-local-decisions/160-karagandinskoi-oblasti/16001400-aktogaiskogo-raiona/2026/1222-ob-utverzhdenii-plana-po-upravleniiu-pastbishchami-i-ikh-ispolzo-G26KJ00036M
+G26VP00024M	234306		
+G26BP00036M	234307	local-akmola	08-local-decisions/152-akmolinskoi-oblasti/15201700-sandyktauskogo-raiona/2026/1224-ob-utverzhdenii-stavok-turistskogo-vznosa-dlia-inostrannykh-graz-G26BP00036M
+G26ZB00033M	234308		
+G26VM00027M	234309	local-east-kazakhstan	08-local-decisions/157-vostochno-kazakhstanskoi-oblasti/15701400-katon-karagaiskogo-raiona/2026/1218-o-biudzhete-katon-karagaiskogo-raiona-na-2027-2029-gody-G26VM00027M
+G26CC00341A	234310	government	06-government/153-aktiubinskoi-oblasti/2026/1218-ob-utverzhdenii-tarifov-na-okazanie-spetsialnykh-sotsialnykh-usl-G26CC00341A
+G26VA00035M	234311	local-east-kazakhstan	08-local-decisions/157-vostochno-kazakhstanskoi-oblasti/15700200-g-ust-kamenogorska/2026/1218-o-biudzhete-goroda-ust-kamenogorska-na-2027-2029-gody-G26VA00035M
+G26VI00022M	234312	local-east-kazakhstan	08-local-decisions/157-vostochno-kazakhstanskoi-oblasti/15701000-glubokovskogo-raiona/2026/1218-o-glubokovskom-raionnom-biudzhete-na-2027-2029-gody-G26VI00022M
+G26VK00045M	234313	local-east-kazakhstan	08-local-decisions/157-vostochno-kazakhstanskoi-oblasti/15701200-zaisanskogo-raiona/2026/1222-o-biudzhete-daiyrskogo-selskogo-okruga-zaisanskogo-raiona-na-202-G26VK00045M
+G26VK00047M	234314	local-east-kazakhstan	08-local-decisions/157-vostochno-kazakhstanskoi-oblasti/15701200-zaisanskogo-raiona/2026/1222-o-biudzhete-karatalskogo-selskogo-okruga-zaisanskogo-raiona-na-2-G26VK00047M
+G26LG00261A	234317		
+G26ABW1584A	234324	government	06-government/151-goroda-astany/2026/1223-ob-utverzhdenii-tarifov-na-okazanie-spetsialnykh-sotsialnykh-usl-G26ABW1584A
+G26KD00317M	234325	local-karaganda	08-local-decisions/160-karagandinskoi-oblasti/16000800-g-balkhasha/2026/1218-o-gorodskom-biudzhete-na-2027-2029-gody-G26KD00317M
+G26FF00026M	234328		
+G26BJ00032M	234330		
+G26FF00022M	234331	local-abai	08-local-decisions/168-oblasti-abai/16800700-beskaragaiskogo-raiona/2026/1218-o-biudzhete-beskaragaiskogo-raiona-na-2027-2029-gody-G26FF00022M
+G26BB12437A	234332	government	06-government/152-akmolinskoi-oblasti/2026/1222-ob-ustanovlenii-tovarishchestvu-s-ogranichennoi-otvetstvennostiu-G26BB12437A
+G26FJ00032M	234334	local-abai	08-local-decisions/168-oblasti-abai/16801100-kokpektinskogo-raiona/2026/1218-o-kokpektinskom-raionnom-biudzhete-na-2027-2029-gody-G26FJ00032M
+G26KD00318M	234335	local-karaganda	08-local-decisions/160-karagandinskoi-oblasti/16000800-g-balkhasha/2026/1218-o-biudzhete-poselkov-gulshat-i-saiak-na-2027-2029-gody-G26KD00318M
+G26FJ00354M	234336		
+G26FJ00352M	234340		
+G26SM00033M	234341		
+G26SC00936M	234343	local-north-kazakhstan	08-local-decisions/165-severo-kazakhstanskoi-oblasti/16500300-aiyrtauskogo-raiona/2026/1222-ob-utverzhdenii-biudzheta-antonovskogo-selskogo-okruga-aiyrtausk-G26SC00936M
+G26SC00937M	234344	local-north-kazakhstan	08-local-decisions/165-severo-kazakhstanskoi-oblasti/16500300-aiyrtauskogo-raiona/2026/1222-ob-utverzhdenii-biudzheta-arykbalykskogo-selskogo-okruga-aiyrtau-G26SC00937M
+G26SC00938M	234345	local-north-kazakhstan	08-local-decisions/165-severo-kazakhstanskoi-oblasti/16500300-aiyrtauskogo-raiona/2026/1222-ob-utverzhdenii-biudzheta-volodarskogo-selskogo-okruga-aiyrtausk-G26SC00938M
+G26SC09310M	234348	local-north-kazakhstan	08-local-decisions/165-severo-kazakhstanskoi-oblasti/16500300-aiyrtauskogo-raiona/2026/1222-ob-utverzhdenii-biudzheta-eletskogo-selskogo-okruga-aiyrtauskogo-G26SC09310M
+G26SC00939M	234349	local-north-kazakhstan	08-local-decisions/165-severo-kazakhstanskoi-oblasti/16500300-aiyrtauskogo-raiona/2026/1222-ob-utverzhdenii-biudzheta-gusakovskogo-selskogo-okruga-aiyrtausk-G26SC00939M
+G26SC09311M	234350	local-north-kazakhstan	08-local-decisions/165-severo-kazakhstanskoi-oblasti/16500300-aiyrtauskogo-raiona/2026/1222-ob-utverzhdenii-biudzheta-imantauskogo-selskogo-okruga-aiyrtausk-G26SC09311M
+G26SC09312M	234355	local-north-kazakhstan	08-local-decisions/165-severo-kazakhstanskoi-oblasti/16500300-aiyrtauskogo-raiona/2026/1222-ob-utverzhdenii-biudzheta-kazanskogo-selskogo-okruga-aiyrtauskog-G26SC09312M
+G26SC09313M	234357	local-north-kazakhstan	08-local-decisions/165-severo-kazakhstanskoi-oblasti/16500300-aiyrtauskogo-raiona/2026/1222-ob-utverzhdenii-biudzheta-kamsaktinskogo-selskogo-okruga-aiyrtau-G26SC09313M
+G26TH00257A	234360		
+G26SC09315M	234363	local-north-kazakhstan	08-local-decisions/165-severo-kazakhstanskoi-oblasti/16500300-aiyrtauskogo-raiona/2026/1222-ob-utverzhdenii-biudzheta-konstantinovskogo-selskogo-okruga-aiyr-G26SC09315M
+G26CF00029M	234366	local-aktobe	08-local-decisions/153-aktiubinskoi-oblasti/15300700-kargalinskogo-raiona/2026/1217-ob-utverzhdenii-kargalinskogo-raionnogo-biudzheta-na-2027-2029-g-G26CF00029M
+G26SC09317M	234370	local-north-kazakhstan	08-local-decisions/165-severo-kazakhstanskoi-oblasti/16500300-aiyrtauskogo-raiona/2026/1222-ob-utverzhdenii-biudzheta-nizhneburlukskogo-selskogo-okruga-aiyr-G26SC09317M
+G26MC00311M	234371	local-mangystau	08-local-decisions/163-mangistauskoi-oblasti/16300700-beineuskogo-raiona/2026/1217-o-raionnom-biudzhete-na-2027-2029-gody-G26MC00311M
+G26SC09319M	234373	local-north-kazakhstan	08-local-decisions/165-severo-kazakhstanskoi-oblasti/16500300-aiyrtauskogo-raiona/2026/1222-ob-utverzhdenii-biudzheta-ukrainskogo-selskogo-okruga-aiyrtausko-G26SC09319M
+G26SE00033M	234378		
+G26FJ00353M	234379		
+G26ZC00042M	234380	local-west-kazakhstan	08-local-decisions/159-zapadno-kazakhstanskoi-oblasti/15900500-burlinskogo-raiona/2026/1217-o-raionnom-biudzhete-na-2027-2029-gody-G26ZC00042M
+G26KN09701A	234381	government	06-government/160-karagandinskoi-oblasti/2026/1225-ob-utverzhdenii-tarifov-na-predostavlenie-spetsialnykh-sotsialny-G26KN09701A
+G26S000032M	234382		
+G26N000357A	234383		
+G26BO00014M	234385	local-akmola	08-local-decisions/152-akmolinskoi-oblasti/15201600-korgalzhynskogo-raiona/2026/1224-o-biudzhete-kyzylsaiskogo-selskogo-okruga-korgalzhynskogo-raiona-G26BO00014M
+G26HE00014M	234387	local-ulytau	08-local-decisions/169-oblasti-ulytau/16900600-ulytauskogo-raiona/2026/1218-o-biudzhete-ulytauskogo-raiona-na-2027-2029-gody-G26HE00014M
+G26NK00157A	234391		
+G26HB00023M	234394	local-ulytau	08-local-decisions/169-oblasti-ulytau/16900300-g-satpaeva/2026/1218-o-gorodskom-biudzhete-na-2027-2029-gody-G26HB00023M
+G26NM00008M	234395		
+G26ABW5114A	234397	government	06-government/151-goroda-astany/2026/1223-o-prisvoenii-gosudarstvennomu-kommunalnomu-predpriiatiiu-na-prav-G26ABW5114A
+G26KR66282A	234400	government	06-government/160-karagandinskoi-oblasti/2026/1217-ob-utverzhdenii-tarifov-na-predostavlenie-spetsialnykh-sotsialny-G26KR66282A
+G26NC00641A	234403	government	06-government/162-kostanaiskoi-oblasti/2026/1222-ob-ustanovlenii-razmera-platy-za-polzovanie-zhilishchem-iz-gosud-G26NC00641A
+G26KO13302A	234405	government	06-government/160-karagandinskoi-oblasti/2026/1224-ob-utverzhdenii-polozheniia-gosudarstvennogo-uchrezhdeniia-appar-G26KO13302A
+G26FE00346M	234417		
+P2600001161	234431	government	06-government/103-pravitelstvo/2026/1224-o-nekotorykh-voprosakh-sozdaniia-semipalatinskoi-zony-iadernoi-b-P2600001161
+G26ZL00035M	234452	local-west-kazakhstan	08-local-decisions/159-zapadno-kazakhstanskoi-oblasti/15901300-terektinskogo-raiona/2026/1217-ob-utverzhdenii-minimalnogo-razmera-vznosov-na-upravlenie-obekto-G26ZL00035M
+G26ZC00041M	234453		
+V26N0040703	234469	government	06-government/162-kostanaiskoi-oblasti/2026/1221-ob-utverzhdenii-pravil-opredeleniia-mest-razmeshcheniia-ustanovk-V26N0040703
